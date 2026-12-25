@@ -1,0 +1,988 @@
+{
+  "slug": "rental-barcode-waiver-pos-and-yard-ops-stack-2026",
+  "title": "租赁条码、免责协议、维保、配送与收银配套软件预算指南（2026）",
+  "subtitle": "按 150 SKU、500 SKU 与 2,500 SKU 三类租赁规模，汇总已核验的 2026 美元公开报价，并给出与 Booqable、EZRentOut、Quipli 合并后的月度及年度总支出。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅供软件公开报价预算参考，不构成设备安全检验或 OSHA/LOLER/PUWER 认证，不构成商业租赁责任与损毁免责条款的法律意见，也不构成保险核保、DOT/车队合规认定或 PCI-DSS 安全审核结论。正式签约前，请向各厂商核实最新报价、税费、交易手续费及席位上限。",
+  "sections": [
+    {
+      "heading": "为什么配套软件总花费常常高于租赁主系统",
+      "paragraphs": [
+        "很多租赁商家选型时，会花几周对比 Booqable、EZRentOut 与 Quipli 的主系统月费，却把条码标签、电子免责协议、预防性维保记录、配送排线、柜台收银、短信提醒、电话座机和人员排班当成无关紧要的小开销。可一旦把每月所有账单加在一起，这些配套软件的总费用经常超过核心租赁系统本身。",
+        "GearGrouse 在 2026 年共核验了 155 款在售及开源产品，其中包括 51 款公开美元价表的商业或免费增值软件、18 个 SPDX 许可证清晰的活跃开源项目，以及 86 款仅提供定制询价的软件。配套工具占了目录接近一半的数量。按席位计费的软件会随员工人数线性上涨，所以在 2 人摄影器材店、5 人工具租赁场站和 18 人区域车队之间，账单差距非常悬殊。",
+        "本指南把 2026 年已核验的美元公开价表整理在一起，对 GearGrouse 的三套标准规模场景（150 SKU / 2 席位、500 SKU / 5 席位、2,500 SKU / 18 席位）做逐列校验的月费与年费汇总，并直接算出叠加 Booqable、EZRentOut、Quipli 后的总预算。文中所有价格均来自 2026-12-25 核验的厂商公开定价页，刷卡费率、短信超额费与实施服务费会单独说明，避免隐藏支出。"
+      ],
+      "bullets": [
+        "在 150 SKU / 2 席位规模下，16 项年付折算的配套软件合计 $310.90/月（$3,730.80/年），超过 Booqable Start（$29/月）十倍以上。",
+        "在 500 SKU / 5 席位规模下，标准配套组合达到 $967.49/月（$11,609.88/年），是 EZRentOut Growth（$419/月，含 4 席位另加 1 个 $20 席位）的两倍多。",
+        "在 2,500 SKU / 18 席位规模下，多班组配套组合达到 $2,328.50/月（$27,942.00/年）；叠加主系统后，不限席位的 Quipli Core（$500/月）反而比 EZRentOut Growth（$679/月）每月省 $179。",
+        "下列全部金额均为软件公开订阅价，不代表法律审查、设备安全认证、车队合规或支付安全验收结论。"
+      ]
+    },
+    {
+      "heading": "条码资产追踪、预防性维保（CMMS）与配送排线公开报价",
+      "paragraphs": [
+        "场站实体管理主要分为三类工具：条码或二维码资产追踪（记录每台编号设备放在哪排货架或哪辆货车）、预防性维保系统 CMMS（记录保养工时、换油和维修工单），以及配送排线软件（规划送货与回收顺序）。目录里也有 Limble CMMS、Asset Panda 和 Onfleet 等仅限询价的工具，但这里列出的是 9 款公开美元价表的代表厂商。",
+        "选购前要看清计费单位。Sortly、Snipe-IT Hosted、Shelf Cloud 和 Routific 按工作区或订单量固定收费，旺季多招临时搬运工账单也不会涨。相反，inFlow Inventory、UpKeep、MaintainX、Fiix CMMS 与 OptimoRoute 按账号或司机人数计费，从 5 人涨到 18 人时，费用会直接翻三倍以上。",
+        "关于 inFlow Inventory，GearGrouse 估算器为了方便横向比较，直接按入门附加席位价（$29/席位/月）做线性计算。实际公开价表中存在阶梯折扣：第 1 至第 5 个附加席位为 $29/月/人（5 个共 $145/月），第 6 至第 15 个降至 $24/月/人，第 16 至第 30 个降至 $19/月/人。因此购买 18 个附加席位实际为 $145 + $240 + $57 = $442/月，比简单乘以 $29 省 $80/月，同时请向厂商确认基础套餐已包含多少席位。"
+      ],
+      "table": {
+        "headers": [
+          "厂商",
+          "分类",
+          "计费单位",
+          "年付 / 月付公开价",
+          "150/2（年付月均）",
+          "500/5（年付月均）",
+          "2,500/18（年付月均）",
+          "档位与阶梯说明"
+        ],
+        "rows": [
+          [
+            "Shelf Cloud",
+            "资产/二维码",
+            "固定档",
+            "$15.83/月（$190/年）",
+            "$15.83",
+            "$15.83",
+            "$15.83",
+            "1 人不限资产免费；Scale $30.83/月（$370/年）"
+          ],
+          [
+            "Sortly",
+            "资产/条码",
+            "固定档",
+            "年付 $24/月 / 月付 $49",
+            "$24",
+            "$24",
+            "$24",
+            "100 件内免费；Advanced $24/$49；Ultra $74/$149"
+          ],
+          [
+            "Snipe-IT Hosted",
+            "资产/条码",
+            "固定档",
+            "年付 $33.33 / 月付 $39.99",
+            "$33.33",
+            "$33.33",
+            "$33.33",
+            "三档年费 $399.99 / $999.99 / $2,499.99；自建 AGPL-3.0 免费"
+          ],
+          [
+            "inFlow Inventory",
+            "资产/库存",
+            "按附加席位",
+            "$29/人/月（1-5 增席）",
+            "$58",
+            "$145",
+            "$522",
+            "阶梯折扣：6-15 人 $24/人，16-30 人 $19/人（18 增席实为 $442）"
+          ],
+          [
+            "MaintainX",
+            "预防维保",
+            "按席位",
+            "年付 $20/人 / 月付 $25/人",
+            "$40",
+            "$100",
+            "$360",
+            "提供免费档；Pro 年付 $65/人（月付 $75/人）"
+          ],
+          [
+            "UpKeep",
+            "预防维保",
+            "按席位",
+            "$24/人/月",
+            "$48",
+            "$120",
+            "$432",
+            "Essential 含 250 积分；Premium $55/人（500 积分）"
+          ],
+          [
+            "Fiix CMMS",
+            "预防维保",
+            "按席位",
+            "$45/人/月",
+            "$90",
+            "$225",
+            "$810",
+            "提供人数受限免费档；Professional $75/人/月"
+          ],
+          [
+            "Routific",
+            "配送排线",
+            "固定档",
+            "$150/月固定价",
+            "$150",
+            "$150",
+            "$150",
+            "100 单/月内免费；1,000 单内不限司机人数"
+          ],
+          [
+            "OptimoRoute",
+            "配送排线",
+            "按司机",
+            "年付 $35.10/人 / 月付 $49",
+            "$70.20",
+            "$175.50",
+            "$631.80",
+            "Lite 年付 $35.10，Pro 年付 $44.10；例 5 司机 × $49 = $245/月"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "电子免责协议、合同签署、柜台收银、支付网关与财务记账报价",
+      "paragraphs": [
+        "从客户下单到资金入账，通常要同时用到电子免责协议、长期租赁合同签署、柜台刷卡收银、线上支付网关和财务记账软件。目录中 QuickBooks Online 和 Stripe 属于询价或非固定月费项目，而 Square POS、Authorize.net 与 Xero 都给出了清晰的美元基础月费。",
+        "电子免责协议的收费方式和普通合同签署不同。Smartwaiver 严格按每月签署份数分档：Basic 每年 $210（折合 $17.50/月，月付 $22，含 100 份），Starter 每年 $575（折合 $47.92/月，月付 $60，含 300 份），Business 每年 $1,580（折合 $131.67/月，月付 $160，含 1,000 份）。GearGrouse 计算器用库存规模作为近似映射（200 件内取 Basic、1,000 件内取 Starter、超过 1,000 件取 Business），但暑期高频游乐或皮划艇门店哪怕只有 80 件装备，签署份数也可能超过 300 份。",
+        "WaiverForever 采用固定基础价加超额计费：Essential $19/月、Standard $39/月、Scale $129/月，均包含前 50 份提交，此后每增加 50 份加收 $5。合同签署软件里，Docusign Personal 为 $11/月（$132/年），而 Standard（年付 $30/人/月）和 Business Pro（年付 $45/人/月）按席位收费；PandaDoc Starter 年付 $19/席位/月（月付 $35），并提供每月 5 份的免费档。需要特别提示：电子签名工具本身不保证免责条款在当地法院有效，也不替代执业律师审核。"
+      ],
+      "table": {
+        "headers": [
+          "厂商",
+          "分类",
+          "计费单位",
+          "年付 / 月付公开价",
+          "150/2（年付月均）",
+          "500/5（年付月均）",
+          "2,500/18（年付月均）",
+          "档位与额外费用说明"
+        ],
+        "rows": [
+          [
+            "Smartwaiver",
+            "电子免责",
+            "按份数近似档",
+            "$17.50 / $47.92 / $131.67",
+            "$17.50",
+            "$47.92",
+            "$131.67",
+            "年付 100/300/1,000 份；月付为 $22/$60/$160"
+          ],
+          [
+            "WaiverForever",
+            "电子免责",
+            "固定档+超额费",
+            "$39/月（Standard）",
+            "$39",
+            "$39",
+            "$39",
+            "Essential $19，Scale $129；含 50 份后每 50 份 +$5"
+          ],
+          [
+            "Docusign",
+            "合同签署",
+            "固定档（个人）",
+            "$11/月（$132/年）",
+            "$11",
+            "$11",
+            "$11",
+            "Standard 年付 $30/人；Business Pro 年付 $45/人"
+          ],
+          [
+            "PandaDoc",
+            "合同签署",
+            "按席位",
+            "年付 $19/人 / 月付 $35",
+            "$38",
+            "$95",
+            "$342",
+            "5 份/月免费；Business 年付 $49（月付 $65）"
+          ],
+          [
+            "Square POS",
+            "柜台收银",
+            "按门店固定档",
+            "$49/门店/月（Plus）",
+            "$49",
+            "$49",
+            "$49",
+            "提供 $0 免费档；Premium $149/门店/月；刷卡费另计"
+          ],
+          [
+            "Authorize.net",
+            "支付网关",
+            "月租+交易费",
+            "$25/月基础费",
+            "$25",
+            "$25",
+            "$25",
+            "刷卡收 2.9% + $0.30，或纯网关 $0.10/笔"
+          ],
+          [
+            "Xero",
+            "财务记账",
+            "固定档",
+            "$27/月（Early 牌价）",
+            "$27",
+            "$27",
+            "$27",
+            "促销结束后美区牌价：Growing $59，Established $97"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "短信提醒、邮件营销、客服工单与电话系统公开报价",
+      "paragraphs": [
+        "客户漏看归还时间、临时改期无人接听，都会直接损伤租赁周转率。目录内有 4 款消息工具（SlickText、SimpleTexting、Brevo、Mailchimp）、3 款客服工单系统（Help Scout、Zendesk、Crisp）以及 3 款电话系统（Quo、Nextiva、Dialpad）公开了 2026 美元价表（其中原 OpenPhone 已更名 Quo）。",
+        "这一组工具最大的区别在于“按工作区一口价”还是“按员工人数计费”。Brevo（Starter 年付折合 $8.08/月）和 Mailchimp（Essentials $13/月、Standard $20/月）不随后台登录人数涨价。Crisp 同样按工作区一口价收费，Mini 为 $45/月，Essentials 为 $95/月。而 Help Scout（年付 $25/人）、Zendesk Support Team（年付 $19/坐席）、Quo（年付 $15/人）、Nextiva（Go $10/人）以及 Dialpad（Voice Essentials $39/人）均按人数叠加。",
+        "人数到了 18 人时，选型差价会迅速拉大。同样配齐 18 人，Crisp Essentials 只收 $95/月，而 Zendesk Support Team 要 $342/月，Help Scout Standard 要 $450/月，单单客服工具每月就差出 $247 至 $355。电话方面，18 人在 Nextiva Go 上是 $180/月，Quo Starter 是 $270/月，Dialpad Voice Essentials 则高达 $702/月。实际经营中，多数租赁场站只会给前台接单人员开通客服与电话账号，不会全员配齐。"
+      ],
+      "table": {
+        "headers": [
+          "厂商",
+          "分类",
+          "计费单位",
+          "年付 / 月付公开价",
+          "150/2（年付月均）",
+          "500/5（年付月均）",
+          "2,500/18（年付月均）",
+          "档位与用量说明"
+        ],
+        "rows": [
+          [
+            "SlickText",
+            "短信提醒",
+            "按条数固定档",
+            "$29/月（500 条）",
+            "$29",
+            "$29",
+            "$29",
+            "更高档：$49（1k）、$79（2k）、$129（3.5k）、$169（5k）"
+          ],
+          [
+            "SimpleTexting",
+            "短信提醒",
+            "年付固定档",
+            "$33.20/月（$398.40/年）",
+            "$33.20",
+            "$33.20",
+            "$33.20",
+            "含全年 6,000 条短信额度，按年结算"
+          ],
+          [
+            "Brevo",
+            "邮件工具",
+            "固定档",
+            "年付 $8.08 / 月付 $9",
+            "$8.08",
+            "$8.08",
+            "$8.08",
+            "Starter $97/年；Standard $18/月或 $194/年"
+          ],
+          [
+            "Mailchimp",
+            "邮件工具",
+            "固定档",
+            "$13/月（Essentials）",
+            "$13",
+            "$13",
+            "$13",
+            "250 联系人免费；Standard $20；Premium $350"
+          ],
+          [
+            "Help Scout",
+            "客服工单",
+            "按席位",
+            "年付 $25/人 / 月付 $30",
+            "$50",
+            "$125",
+            "$450",
+            "Plus 年付 $45/人（月付 $54/人）"
+          ],
+          [
+            "Zendesk",
+            "客服工单",
+            "按坐席",
+            "年付 $19/坐席/月",
+            "$38",
+            "$95",
+            "$342",
+            "Support Team $19；Suite Team $55；Suite Pro $115"
+          ],
+          [
+            "Crisp",
+            "客服工单",
+            "工作区一口价",
+            "$45/月（Mini）",
+            "$45",
+            "$45",
+            "$45",
+            "不限基础坐席；Essentials $95/月"
+          ],
+          [
+            "Quo (OpenPhone)",
+            "电话系统",
+            "按席位",
+            "年付 $15/人 / 月付 $19",
+            "$30",
+            "$75",
+            "$270",
+            "Business 年付 $23/人（月付 $33/人）"
+          ],
+          [
+            "Nextiva",
+            "电话系统",
+            "按席位",
+            "$10/人/月（Go）",
+            "$20",
+            "$50",
+            "$180",
+            "Business $25/人/月；CX $75/人/月"
+          ],
+          [
+            "Dialpad",
+            "电话系统",
+            "按席位",
+            "$39/人/月（Essentials）",
+            "$78",
+            "$195",
+            "$702",
+            "Advanced $59/人/月；Contact Center $89/人/月"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "人员排班、内部协作、自动化连接与展示官网报价",
+      "paragraphs": [
+        "除了直接面向客户的软件，场站内部还要依靠一套后台协作工具来保证发车准点：包括仓库和装卸人员排班表、出库点检操作手册、套装配件清单、维修任务跟踪、自动同步表单与订单的连接器，以及对外展示设备的官网。",
+        "这类软件绝大多数按人头收费，单价哪怕只差几美元，放到 18 人团队里也会明显拉开差距。When I Work Essentials（$2.50/人/月）18 人只要 $45/月，Deputy Core（$5/人/月）是 $90/月；Homebase Essentials 按门店收 $30/月一口价，单门店且不超过 10 人时还提供免费档。如果是多门店连锁，Homebase 会随门店数量翻倍，而 Deputy 和 When I Work 只随员工总数增加。",
+        "官网建设方面，Webflow（Basic 年付 $15/月、CMS 年付 $25/月）和 Framer（Basic 年付 $10/月、Pro 年付 $30/月）都是低价固定月费，可以直接用来对比租赁系统自带的建站附加包（如 Booqable 官网插件另加 $19/月）。各工具之间传递询盘、免责签署和群通知，一般使用 Zapier（每月 100 次任务免费，Professional 年付 $19.99/月起，Team $69/月起）。"
+      ],
+      "table": {
+        "headers": [
+          "厂商",
+          "分类",
+          "计费单位",
+          "年付 / 月付公开价",
+          "150/2（年付月均）",
+          "500/5（年付月均）",
+          "2,500/18（年付月均）",
+          "档位与范围说明"
+        ],
+        "rows": [
+          [
+            "When I Work",
+            "人员排班",
+            "按席位",
+            "$2.50/人/月",
+            "$5",
+            "$12.50",
+            "$45",
+            "Pro $5/人/月；Premium $8/人/月"
+          ],
+          [
+            "Deputy",
+            "人员排班",
+            "按席位",
+            "$5/人/月（Core）",
+            "$10",
+            "$25",
+            "$90",
+            "Ops $6.50/人/月；Pro $9/人/月"
+          ],
+          [
+            "Homebase",
+            "人员排班",
+            "按门店固定档",
+            "$30/门店/月",
+            "$30",
+            "$30",
+            "$30",
+            "1 门店（<=10 人）免费；All-in-One $120/门店/月"
+          ],
+          [
+            "Slack",
+            "内部沟通",
+            "按席位",
+            "年付 $7.25 / 月付 $8.75",
+            "$14.50",
+            "$36.25",
+            "$130.50",
+            "免费保留 90 天记录；Business+ $15/人/月"
+          ],
+          [
+            "Notion",
+            "手册文档",
+            "按席位",
+            "$10/席位/月（Plus）",
+            "$20",
+            "$50",
+            "$180",
+            "个人免费；Business $20/席位/月"
+          ],
+          [
+            "Airtable",
+            "配件清单",
+            "按席位",
+            "年付 $20/人/月",
+            "$40",
+            "$100",
+            "$360",
+            "Business 年付 $45/人/月"
+          ],
+          [
+            "Linear",
+            "维修任务",
+            "按席位",
+            "年付 $10/人/月",
+            "$20",
+            "$50",
+            "$180",
+            "免费支持 2 团队、250 条任务"
+          ],
+          [
+            "Zapier",
+            "自动连接",
+            "固定档",
+            "年付 $19.99/月（Pro）",
+            "$19.99",
+            "$19.99",
+            "$19.99",
+            "100 任务/月免费；Team $69/月起"
+          ],
+          [
+            "Webflow",
+            "展示官网",
+            "固定档",
+            "年付 $15/月（Basic）",
+            "$15",
+            "$15",
+            "$15",
+            "CMS 档年付 $25/月，适合产品目录页"
+          ],
+          [
+            "Framer",
+            "展示官网",
+            "固定档",
+            "年付 $10/月（Basic）",
+            "$10",
+            "$10",
+            "$10",
+            "子域名免费；Pro 档年付 $30/月"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "三档规模配套软件总预算：150、500 与 2,500 SKU 组合测算",
+      "paragraphs": [
+        "为了避免重复计算功能重叠的软件，下表按年付折算价为三类租赁商家各配齐一套完整的 16 项配套工具清单，每一行都能与前文公开价表逐项对应。这里不包含刷卡百分比手续费（如 Authorize.net 的 2.9% + $0.30）、超额短信或免责份数费用以及人工实施成本，方便纯软件订阅支出横向比较。",
+        "150 SKU / 2 席位精品店刻意使用了 Routific 免费档（月 100 单以内）和 Square POS 免费档，16 项合计 $310.90/月（$3,730.80/年）。如果把这同一套组合改为按月付费，MaintainX（+$10）、Smartwaiver Basic（+$4.50）、Brevo（+$0.92）、Quo（+$8）和 Slack（+$3）合计会多出 $26.42/月，总计升至 $337.32/月。若把 Shelf Cloud（$15.83）换成 Sortly Advanced，年付多 $8.17/月，月付则会多 $33.17/月（$49 对比 $15.83）。",
+        "500 SKU / 5 席位独立场站升级到付费排线（Routific $150）、付费收银（Square Plus $49）、PandaDoc Starter（$95）、Help Scout（$125）、Xero Growing（$59）及 1,000 条短信档，年付月均合计 $967.49/月（$11,609.88/年）；改为月付会多出 $176.24/月（Snipe-IT Hosted +$6.66、MaintainX +$25、Smartwaiver Starter +$12.08、PandaDoc Starter +$80、Help Scout +$25、Quo +$20、Slack +$7.50），总计 $1,143.73/月。2,500 SKU / 18 席位多班组车队按 1,000 单以内测算为 $2,328.50/月（$27,942.00/年）；若超过 1,000 单且配有 8 名专职司机，改用 OptimoRoute Lite 年付（$280.80/月）需额外增加 $130.80/月。"
+      ],
+      "table": {
+        "headers": [
+          "业务环节",
+          "150 SKU / 2 席位选型",
+          "150/2 月费",
+          "500 SKU / 5 席位选型",
+          "500/5 月费",
+          "2,500 SKU / 18 席位选型",
+          "2,500/18 月费"
+        ],
+        "rows": [
+          [
+            "条码与资产追踪",
+            "Shelf Cloud Team",
+            "$15.83",
+            "Snipe-IT Hosted（年付 $399.99）",
+            "$33.33",
+            "Snipe-IT Hosted（年付 $999.99）",
+            "$83.33"
+          ],
+          [
+            "预防性维保 (CMMS)",
+            "MaintainX Basic（2 席位）",
+            "$40",
+            "MaintainX Basic（5 席位）",
+            "$100",
+            "UpKeep Essential（18 席位）",
+            "$432"
+          ],
+          [
+            "配送排线",
+            "Routific 免费档（<=100 单）",
+            "$0",
+            "Routific 固定档（<=1,000 单）",
+            "$150",
+            "Routific 固定档（<=1,000 单）",
+            "$150"
+          ],
+          [
+            "电子免责协议",
+            "Smartwaiver Basic（年付 $210）",
+            "$17.50",
+            "Smartwaiver Starter（年付 $575）",
+            "$47.92",
+            "Smartwaiver Business（年付 $1,580）",
+            "$131.67"
+          ],
+          [
+            "合同电子签署",
+            "Docusign Personal（年付 $132）",
+            "$11",
+            "PandaDoc Starter（5 席位）",
+            "$95",
+            "PandaDoc Starter（18 席位）",
+            "$342"
+          ],
+          [
+            "柜台收银 (POS)",
+            "Square POS 免费档（1 门店）",
+            "$0",
+            "Square POS Plus（1 门店）",
+            "$49",
+            "Square POS Premium（1 门店）",
+            "$149"
+          ],
+          [
+            "线上支付网关基础费",
+            "Authorize.net 月租",
+            "$25",
+            "Authorize.net 月租",
+            "$25",
+            "Authorize.net 月租",
+            "$25"
+          ],
+          [
+            "财务记账",
+            "Xero Early（标准牌价）",
+            "$27",
+            "Xero Growing（标准牌价）",
+            "$59",
+            "Xero Established（标准牌价）",
+            "$97"
+          ],
+          [
+            "短信取还提醒",
+            "SlickText（500 条短信）",
+            "$29",
+            "SlickText（1,000 条短信）",
+            "$49",
+            "SlickText（3,500 条短信）",
+            "$129"
+          ],
+          [
+            "邮件通知与营销",
+            "Brevo Starter（年付 $97）",
+            "$8.08",
+            "Mailchimp Essentials",
+            "$13",
+            "Mailchimp Standard",
+            "$20"
+          ],
+          [
+            "客服工单",
+            "Zendesk Support Team（2 座席）",
+            "$38",
+            "Help Scout Standard（5 席位）",
+            "$125",
+            "Crisp Essentials（工作区固定价）",
+            "$95"
+          ],
+          [
+            "租赁前台电话",
+            "Quo Starter（2 席位）",
+            "$30",
+            "Quo Starter（5 席位）",
+            "$75",
+            "Nextiva Go（18 席位）",
+            "$180"
+          ],
+          [
+            "场站与人员排班",
+            "When I Work Essentials（2 席位）",
+            "$5",
+            "Deputy Core（5 席位）",
+            "$25",
+            "Deputy Core（18 席位）",
+            "$90"
+          ],
+          [
+            "内部即时沟通",
+            "Slack Pro（2 席位）",
+            "$14.50",
+            "Slack Pro（5 席位）",
+            "$36.25",
+            "Slack Pro（18 席位）",
+            "$130.50"
+          ],
+          [
+            "操作手册与清单",
+            "Notion Plus（2 席位）",
+            "$20",
+            "Notion Plus（5 席位）",
+            "$50",
+            "Notion Plus（18 席位）",
+            "$180"
+          ],
+          [
+            "自动化与官网展示",
+            "Zapier Pro + Framer Basic",
+            "$29.99",
+            "Zapier Pro + Webflow Basic",
+            "$34.99",
+            "Zapier Team + Webflow CMS",
+            "$94"
+          ],
+          [
+            "配套软件月费合计",
+            "16 项相加",
+            "$310.90",
+            "16 项相加",
+            "$967.49",
+            "16 项相加",
+            "$2,328.50"
+          ],
+          [
+            "配套软件年费合计",
+            "月费 × 12",
+            "$3,730.80",
+            "月费 × 12",
+            "$11,609.88",
+            "月费 × 12",
+            "$27,942"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "叠加核心租赁系统后的总支出：Booqable、EZRentOut 与 Quipli",
+      "paragraphs": [
+        "把核心租赁系统的年付月均费用直接加上 16 项配套工具合计金额，就能看到企业真正需要承担的软件总账单。这里选取三款定价机制各不相同的代表厂商：Booqable（固定分档：Start 年付 $29、Grow 年付 $69 含 5 附加席位、Scale 年付 $149 含 10 附加席位；官网另加 $19/月，移动收银另加 $9/人/月）、EZRentOut（Growth 年付 $399 含 4 席位，增席 $20/人；Premium 年付 $499 含 6 席位，增席 $20/人）以及 Quipli（Core 每年 $6,000/门店，折合 $500/月，不限席位）。",
+        "团队规模越大，核心系统之间的差价在总账单中的占比越低。150 SKU / 2 席位下，Booqable Start 加配套合计 $339.90/月，而 EZRentOut Growth 加配套为 $709.90/月，相差一倍多。到了 2,500 SKU / 18 席位，Booqable Scale 加配套为 $2,477.50/月（注：需先向厂商核实 18 席位是否超出 Scale 标注的 10 个附加席位，并视外勤需求决定是否另加 $9/人/月移动收银），而 Quipli Core 加配套为 $2,828.50/月，总差幅缩窄到约 14%，却换来了不限人数和每周 7 天美国支持。",
+        "更值得关注的是 EZRentOut 与 Quipli 的反超拐点。在 500 SKU / 5 席位下，EZRentOut Growth（$419/月）比 Quipli Core（$500/月）便宜 $81/月（省 $972/年）。可到了 2,500 SKU / 18 席位，附加席位把 EZRentOut Growth 推高到 $679/月（$399 + 14 × $20），Premium 推高到 $739/月（$499 + 12 × $20），此时单门店不限席位的 Quipli Core（$500/月）反而比 Growth 每月省 $179（$2,148/年），比 Premium 每月省 $239（$2,868/年）。"
+      ],
+      "table": {
+        "headers": [
+          "核心租赁系统（年付结算）",
+          "150 SKU / 2 席位总计",
+          "500 SKU / 5 席位总计",
+          "2,500 SKU / 18 席位总计"
+        ],
+        "rows": [
+          [
+            "Booqable Start（入门固定档）",
+            "$29 + $310.90 = $339.90/月（年 $4,078.80）",
+            "$29 + $967.49 = $996.49/月（年 $11,957.88）",
+            "需向厂商确认附加席位上限"
+          ],
+          [
+            "Booqable Grow（含 5 个附加席位）",
+            "不对应 2 席位档",
+            "$69 + $967.49 = $1,036.49/月（年 $12,437.88）",
+            "需向厂商确认附加席位上限"
+          ],
+          [
+            "Booqable Scale（含 10 个附加席位）",
+            "不对应 2 席位档",
+            "不对应 5 席位档",
+            "$149 + $2,328.50 = $2,477.50/月（年 $29,730）"
+          ],
+          [
+            "EZRentOut Growth（含 4 席位，增席 $20）",
+            "$399 + $310.90 = $709.90/月（年 $8,518.80）",
+            "$419 + $967.49 = $1,386.49/月（年 $16,637.88）",
+            "$679 + $2,328.50 = $3,007.50/月（年 $36,090）"
+          ],
+          [
+            "EZRentOut Premium（含 6 席位，增席 $20）",
+            "不对应 2 席位档",
+            "不对应 5 席位档",
+            "$739 + $2,328.50 = $3,067.50/月（年 $36,810）"
+          ],
+          [
+            "Quipli Core（不限席位，单门店）",
+            "$500 + $310.90 = $810.90/月（年 $9,730.80）",
+            "$500 + $967.49 = $1,467.49/月（年 $17,609.88）",
+            "$500 + $2,328.50 = $2,828.50/月（年 $33,942）"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "可以直接省钱的 8 个关键切换阈值",
+      "paragraphs": [
+        "初创团队完全没必要第一天就买齐全部高档位。把公开美元报价放一起算清人数、订单量与免责份数的交叉点，就能知道什么时候该换软件或换计费方式。",
+        "几个交叉点非常直观。排线方面，Routific 固定 $150/月（1,000 单内）在年付 5 名司机以上（$175.50/月）就比 OptimoRoute Lite 便宜，月付下 4 名司机（$196/月）就已经更划算。免责方面，一旦月签署份数超过 100 份，Smartwaiver 年付（300 份 $47.92/月）显著低于 WaiverForever Standard 加超额费（300 份 $64/月）。客服方面，Crisp Essentials 一口价 $95/月刚好等于 5 个 Zendesk Support Team 坐席的价格，从第 6 个坐席起更省钱；对照 Help Scout Standard，从第 4 人起就能回本。",
+        "此外，不少工具的入门免费档足够支撑早期试营业：Shelf Cloud 免费 1 人、Sortly 免费 100 件、Square POS 免费版、Homebase 单门店 10 人内免费、Zapier 每月 100 次任务免费、Routific 每月 100 单内免费、PandaDoc 每月 5 份免费。合理利用这些免费档，能让 1 至 2 人的小店在订单稳定前每月少花 $200 以上。"
+      ],
+      "table": {
+        "headers": [
+          "对比组合",
+          "低用量更省钱",
+          "切换拐点",
+          "高用量更省钱",
+          "已核验年付算例"
+        ],
+        "rows": [
+          [
+            "OptimoRoute Lite vs Routific",
+            "OptimoRoute（4 司机内）",
+            "5 名司机且 <=1,000 单",
+            "Routific 固定 $150/月",
+            "4 人 $140.40 vs 5 人 $175.50 vs $150"
+          ],
+          [
+            "WaiverForever vs Smartwaiver",
+            "WaiverForever（$19-$39）",
+            "每月超 100 份免责",
+            "Smartwaiver 年付档",
+            "300 份：WF $64 vs SW $47.92；1,000 份：$224 vs $131.67"
+          ],
+          [
+            "Help Scout vs Crisp Essentials",
+            "Help Scout（1-3 席位）",
+            "第 4 个客服账号起",
+            "Crisp 一口价 $95/月",
+            "3 人 $75 vs 4 人 $100 vs $95 一口价"
+          ],
+          [
+            "Zendesk vs Crisp Essentials",
+            "Zendesk（1-5 坐席）",
+            "第 6 个客服坐席起",
+            "Crisp 一口价 $95/月",
+            "5 人同为 $95；6 人 $114 vs $95 一口价"
+          ],
+          [
+            "Nextiva Go vs Quo vs Dialpad",
+            "Nextiva Go（$10/人）",
+            "全人数段（按牌价）",
+            "Nextiva Go 价格最低",
+            "18 人：Nextiva $180 vs Quo $270 vs Dialpad $702"
+          ],
+          [
+            "MaintainX vs UpKeep vs Fiix",
+            "MaintainX（年付 $20/人）",
+            "全人数段（按牌价）",
+            "MaintainX 价格最低",
+            "18 人：MX $360 vs UK $432 vs Fiix $810"
+          ],
+          [
+            "Homebase vs Deputy Core",
+            "Deputy Core（1-6 人）",
+            "单门店第 7 人起",
+            "Homebase $30/门店/月",
+            "6 人同为 $30；单店 18 人 HB $30 vs Deputy $90"
+          ],
+          [
+            "Shelf Cloud vs Sortly vs Snipe-IT",
+            "Shelf Cloud（$15.83/月）",
+            "看功能深度与自建能力",
+            "Snipe-IT 托管或自建 $0",
+            "年费：$190 vs $288 vs $399.99"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "下单前减少虚增席位与隐藏交易费的三个动作",
+      "paragraphs": [
+        "第一个动作是按岗位缩减席位。并不是每个货车司机和洗帐篷的兼职人员，都需要拥有 PandaDoc、Help Scout、Xero、Notion 和 Linear 的付费账号。外勤和仓库员工一般只需要排班、扫码和维保工单权限，把合同起草、客服工单和财务账号严格留给前台及办公室员工，账单立刻会大幅下降。",
+        "第二个动作是单独核算按比例扣除的交易费。这些费用不会出现在软件订阅表里，却往往是最大支出。Authorize.net 在 $25/月之外收取 2.9% + $0.30 的刷卡费（对接其他收单行时为 $0.10/笔网关费），Square POS 同样另收交易费。以每月 $40,000 的刷卡租赁流水计算，2.9% 手续费高达 $1,160/月，轻松超过整套中小团队的软件费。",
+        "第三个动作是提前区分按门店计费与按 SKU 计费。Quipli Core（$6,000/年/店）、Homebase（$30/月/店）、Square POS（$49/$149/店）以及 EZRentOut（Growth 1 店、Premium 2 店）都对门店数量敏感。计划开第二家分店时，门店倍增带来的账单跳涨往往远大于多添置 200 件库存。"
+      ],
+      "bullets": [
+        "精简非必要席位：在 18 人车队中，仅给 5 名办公室员工开通 PandaDoc Starter 和 Help Scout，两项合计每月就省 $572（$342 + $450 - $95 - $125，年省 $6,864）。",
+        "淡季明显的商家谨慎锁定年付：如果冬季有 4 个月停业或大幅缩减人员，哪怕月付单价高出 15% 至 50%，按月启停的年度总成本也可能更低。",
+        "明确合规边界：支付网关协议不能替代 PCI-DSS 安全评审，电子免责软件不能替代律师咨询，CMMS 维保记录也不能充当 OSHA、LOLER、PUWER 或 DOT 合规证明。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "为什么在 Booqable 或 Quipli 之外，还要单独计算 16 项配套工具？",
+      "a": "核心租赁系统主要解决报价、档期、预约和开票，但真实场站日常还离不开扫码盘点、预防维保、送货排线、免责签署、柜台收银、财务记账、短信提醒、客服邮箱、前台电话、排班和展示官网。把这 16 项合起来测算，才能看清每月真正的软件总开支。"
+    },
+    {
+      "q": "表格里的合并总价是否包含 2.9% + $0.30 这类刷卡手续费？",
+      "a": "不包含。合并总价只统计已核验的软件固定订阅牌价。刷卡比例费用（例如 Authorize.net 的 2.9% + $0.30 或纯网关 $0.10/笔、Square POS 交易费）、税费、扫码枪硬件、短信超额费及实施服务费都会随营业额或采购量变化，需另列预算。"
+    },
+    {
+      "q": "为什么 18 席位时 Quipli Core（$500/月）比 EZRentOut Growth 更便宜？",
+      "a": "Quipli Core 单门店年付 $6,000（月均 $500），不限席位人数。EZRentOut Growth 年付 $399/月只包含 4 席位，每多 1 人加收 $20/月，18 人时涨到 $679/月（$399 + 14 × $20），所以单门店下 Quipli 每月省 $179（年省 $2,148）。但在 2 至 9 人规模下，EZRentOut Growth 依然更便宜（9 人 $499 对比 $500；10 人起达 $519）。"
+    },
+    {
+      "q": "用库存 SKU 数量来估算 Smartwaiver 档位准确吗？",
+      "a": "只能当作粗略估算参考。Smartwaiver 实际上按每月签署的免责份数计费（100、300 或 1,000 份）。只有 80 件设备但周末高频周转的游乐或水上门店，很容易超过 300 份；而 600 件重型设备主要长租给固定承包商的车队，每月可能还不到 100 份。购买前务必按实际月签署量选档。"
+    },
+    {
+      "q": "什么时候应该选 Routific，什么时候该选 OptimoRoute？",
+      "a": "每月配送 101 至 1,000 单且年付司机达到 5 人以上（月付达到 4 人以上）时，Routific $150/月固定价更划算。若司机少于 5 人，或者月单量超过 1,000 单上限，则适合按司机计费的 OptimoRoute Lite（年付 $35.10/人/月）。月单量不超过 100 单时可先用 Routific 免费档。"
+    },
+    {
+      "q": "500 SKU 场站能否用免费开源工具替代 Sortly 或 Snipe-IT Hosted？",
+      "a": "可以，前提是团队有人负责服务器部署、数据备份、版本升级和安全补丁。Snipe-IT 核心版本采用 AGPL-3.0 协议，许可证费为 $0；GearGrouse 另外核验了 18 个活跃且许可证清晰的开源项目，累计 155,700 GitHub 星标。如果没有运维人手，直接付 $399.99/年买托管版 Snipe-IT 或 $190/年买 Shelf Cloud 通常比外包运维更省钱。"
+    },
+    {
+      "q": "为什么 Booqable 在 500/5 场景中同时列出了 Start 和 Grow？",
+      "a": "Start（年付 $29/月）适合单人或极小团队，是目录里的入门基准价；Grow（年付 $69/月）明确标注含 5 个附加席位，更贴近 5 人场站；Scale（年付 $149/月）标注含 10 个附加席位。签约前请确认各档实际席位上限，以及官网插件（+$19/月）和移动收银插件（+$9/人/月）是否需要加购。"
+    },
+    {
+      "q": "使用了 CMMS 维保、电子免责和支付网关软件，是否等于合规通过？",
+      "a": "不等于。GearGrouse 仅整理软件公开报价供预算对比。维保记录不替代 OSHA、LOLER、PUWER 或 DOT 检验认证；电子免责协议不构成律师意见或保险核保通过；支付网关合同也不代表完成 PCI-DSS 验收。涉及监管或责任事项，请咨询相应持牌专业人士。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Booqable Pricing",
+      "url": "https://booqable.com/pricing/"
+    },
+    {
+      "label": "EZRentOut Pricing",
+      "url": "https://www.ezrentout.com/pricing/"
+    },
+    {
+      "label": "Quipli Pricing",
+      "url": "https://www.quipli.com/pricing/"
+    },
+    {
+      "label": "Sortly Pricing",
+      "url": "https://www.sortly.com/pricing/"
+    },
+    {
+      "label": "Snipe-IT Hosted Pricing",
+      "url": "https://snipeitapp.com/pricing"
+    },
+    {
+      "label": "Shelf Cloud Pricing",
+      "url": "https://www.shelf.nu/pricing"
+    },
+    {
+      "label": "inFlow Inventory Pricing",
+      "url": "https://www.inflowinventory.com/pricing"
+    },
+    {
+      "label": "UpKeep Pricing",
+      "url": "https://upkeep.com/pricing/"
+    },
+    {
+      "label": "MaintainX Pricing",
+      "url": "https://www.getmaintainx.com/pricing/"
+    },
+    {
+      "label": "Fiix CMMS Pricing",
+      "url": "https://fiixsoftware.com/pricing/"
+    },
+    {
+      "label": "Routific Pricing",
+      "url": "https://www.routific.com/pricing"
+    },
+    {
+      "label": "OptimoRoute Pricing",
+      "url": "https://optimoroute.com/pricing/"
+    },
+    {
+      "label": "Smartwaiver Pricing",
+      "url": "https://www.smartwaiver.com/pricing/"
+    },
+    {
+      "label": "WaiverForever Pricing",
+      "url": "https://www.waiverforever.com/pricing"
+    },
+    {
+      "label": "Docusign Pricing",
+      "url": "https://www.docusign.com/products-and-pricing"
+    },
+    {
+      "label": "PandaDoc Pricing",
+      "url": "https://www.pandadoc.com/pricing/"
+    },
+    {
+      "label": "Square POS Pricing",
+      "url": "https://squareup.com/us/en/point-of-sale"
+    },
+    {
+      "label": "Authorize.net Pricing",
+      "url": "https://www.authorize.net/sign-up/pricing.html"
+    },
+    {
+      "label": "Xero US Pricing Plans",
+      "url": "https://www.xero.com/us/pricing-plans/"
+    },
+    {
+      "label": "SlickText Pricing",
+      "url": "https://www.slicktext.com/pricing"
+    },
+    {
+      "label": "SimpleTexting Pricing",
+      "url": "https://simpletexting.com/pricing/"
+    },
+    {
+      "label": "Brevo Pricing",
+      "url": "https://www.brevo.com/pricing/"
+    },
+    {
+      "label": "Mailchimp Pricing",
+      "url": "https://mailchimp.com/pricing/marketing/"
+    },
+    {
+      "label": "Help Scout Pricing",
+      "url": "https://www.helpscout.com/pricing/"
+    },
+    {
+      "label": "Zendesk Pricing",
+      "url": "https://www.zendesk.com/pricing/"
+    },
+    {
+      "label": "Crisp Pricing",
+      "url": "https://crisp.chat/en/pricing/"
+    },
+    {
+      "label": "Quo (OpenPhone) Pricing",
+      "url": "https://www.quo.com/pricing"
+    },
+    {
+      "label": "Nextiva Pricing",
+      "url": "https://www.nextiva.com/nextiva-pricing"
+    },
+    {
+      "label": "Dialpad Pricing",
+      "url": "https://www.dialpad.com/pricing/"
+    },
+    {
+      "label": "Deputy Pricing",
+      "url": "https://www.deputy.com/pricing"
+    },
+    {
+      "label": "Homebase Pricing",
+      "url": "https://www.joinhomebase.com/pricing"
+    },
+    {
+      "label": "When I Work Pricing",
+      "url": "https://wheniwork.com/pricing"
+    },
+    {
+      "label": "Slack Pricing",
+      "url": "https://slack.com/pricing"
+    },
+    {
+      "label": "Notion Pricing",
+      "url": "https://www.notion.so/pricing"
+    },
+    {
+      "label": "Airtable Pricing",
+      "url": "https://www.airtable.com/pricing"
+    },
+    {
+      "label": "Linear Pricing",
+      "url": "https://linear.app/pricing"
+    },
+    {
+      "label": "Zapier Pricing",
+      "url": "https://zapier.com/pricing"
+    },
+    {
+      "label": "Webflow Pricing",
+      "url": "https://webflow.com/pricing"
+    },
+    {
+      "label": "Framer Pricing",
+      "url": "https://www.framer.com/pricing"
+    }
+  ]
+}

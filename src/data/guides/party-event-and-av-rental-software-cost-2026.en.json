@@ -1,0 +1,232 @@
+{
+  "slug": "party-event-and-av-rental-software-cost-2026",
+  "title": "Party, Event & AV Rental Software Cost Guide (2026)",
+  "subtitle": "Modular Rentman pricing math, Current RMS vs HireHop seat scaling, 3% booking-fee crossovers on Checkfront and Rezdy, scheduling add-ons, and quote-only production benchmarks.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. NOT equipment safety, OSHA/LOLER/PUWER inspection certification, commercial rental liability or damage-waiver legal advice, insurance underwriting, DOT/fleet compliance certification, or PCI-DSS sign-off.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Why Event & AV Software Invoices Diverge Quickly",
+      "paragraphs": [
+        "Party, tent, staging, and AV production houses buy software very differently from tool yards. A single live show pulls together account managers, project coordinators, warehouse pack teams, lighting or audio techs, freelance crew rosters, and customer consultation calendars. Under modular pricing (Rentman), all-in per-user licensing (Current RMS, HireHop), or online booking commissions (Checkfront, Rezdy), two production companies with the same annual revenue can pay wildly different software bills.",
+        "This guide analyzes verified 2026 USD pricing inside GearGrouse's event-av (30 items) and rental-erp (33 items) catalog segments, plus scheduling tools, 0%-commission flat baselines (Booqable, Reservety, EZRentOut, Quipli), and seven quote-only event, tour, and peer-to-peer benchmarks (Rentopian, RW Elephant, Flex Rental Solutions, FareHarbor, Peek Pro, ShareGrid, Wedio). Every rate and source URL matches the 2026-12-25 verified facts sheet.",
+        "Four headline numbers frame most event and AV software evaluations:"
+      ],
+      "bullets": [
+        "Lean Rentman beats HireHop and Current RMS at every power-user count: Platform ($39) + Inventory Std ($19/power user) totals $229/mo monthly ($210.68/mo with 8% annual discount) at 10 power users, versus HireHop Pro at $352/mo and Current RMS at $557/mo monthly ($510.58/mo annual effective).",
+        "Even a stacked Rentman Pro configuration (Platform + Inventory Pro $25/pu + Crew $30 + Organize $14 + QR $9/u + Quoting $9/u, modeled with Crew and Organize billed once) flips below Current RMS starting at 6 power users ($341 vs $347 monthly; $313.72 vs $318.08 annual effective).",
+        "Percentage commissions add up faster than most small party-rental owners realize: a 3% online booking fee on Checkfront ($99 + 3%) crosses above Booqable Scale annual ($149/mo, 0% commission) at just $1,666.67/mo in online bookings—and crosses above HireHop 5 users ($192/mo) at $3,100/mo.",
+        "Do not burn full ERP seats on sales consultations or freelance shift reminders: Setmore is free up to 4 users ($5/user/mo annual beyond), SavvyCal is $10/user/mo annual, When I Work Essentials starts at $2.50/user/mo, and Deputy Core starts at $5/user/mo."
+      ]
+    },
+    {
+      "heading": "2026 Event, AV & Booking Software Pricing Models at a Glance",
+      "paragraphs": [
+        "Before pricing out a crew of 10 or 35 technicians, group vendors by whether they charge per module, per login seat, per online booking dollar, or by custom quote. Notice that Checkfront exempts offline sales from its 3% fee—a critical distinction for wedding and corporate AV houses that close 70% to 90% of orders by invoice or phone rather than self-serve web checkout."
+      ],
+      "table": {
+        "headers": ["Vendor", "Category & Model", "Published 2026 Pricing", "Variable Fee / Discount", "Best-Fit Event or AV Team"],
+        "rows": [
+          ["Rentman", "Event & AV, modular", "Platform $39/mo + Inv Std $19/pu (Pro $25), Crew $14/$24/$30, Organize $14, QR $9/u, Quoting $9/u", "8% yearly discount across modules", "AV, lighting, staging & touring production houses"],
+          ["Current RMS", "Rental ERP, base + seat", "Monthly $84.50 first + $52.50/extra; Annual $929.50/yr ($77.46 eff.) + $48.13/extra eff.", "1 month free on annual plan", "Event & AV hire firms wanting unified seat pricing"],
+          ["HireHop", "Rental ERP, freemium + seat", "Free 1-user Starter; Pro approx USD $64 first + $32/extra (10u = $352/mo)", "Billed in GBP (£46 / £23 + VAT)", "Budget-conscious hire shops & multi-warehouse teams"],
+          ["Checkfront", "Booking, base + % fee", "$99/mo base + 3% online booking fee (offline sales free); alt $225/mo tier listed", "3% online only (verify $225 tier rules)", "Hybrid party/activity rentals taking web + phone orders"],
+          ["Rezdy", "Booking, tiered + % fee", "Foundation $49/mo; Accelerate $99/mo; Expansion $249/mo", "+3% per online booking across listed tiers", "Tour, recreation & equipment-activity operators"],
+          ["Booqable (baseline)", "Flat tier, 0% commission", "Annual $29 / $69 / $149; Monthly $35 / $87 / $187 mo", "Website +$19/mo; Mobile POS +$9/user/mo", "Boutique party/camera shops avoiding 3% fees"],
+          ["Reservety (baseline)", "Flat tier, 0% commission", "Starter $59/mo; Pro $99/mo", "3 smart locks incl., then $5/dev/mo", "Simple online storefronts with 0% booking commission"],
+          ["Acuity Scheduling", "Scheduling, flat tier", "Starter $16/$20; Standard $27/$34; Premium $55/$69 mo (annual/monthly)", "No per-seat multiplier listed", "Showroom visits, bridal consultations & fittings"],
+          ["Setmore", "Scheduling, freemium seat", "Free up to 4 users; Pro $5/user/mo annual ($12 monthly)", "58% off monthly when billed annually", "Lean fitting rooms & consultation desks"],
+          ["SavvyCal", "Scheduling, per user", "Basic $10/user/mo annual ($12 monthly)", "2-dollar/mo annual discount", "Sales reps booking gear-fitting & quote calls"],
+          ["Cal.com", "Scheduling, freemium seat", "Free individuals; Teams $12/user/mo; Organizations $28/user/mo", "Free solo tier available", "Production teams needing custom calendar routing"],
+          ["Calendly", "Scheduling, freemium seat", "Free tier; Standard $10/seat/mo; Teams $16/seat/mo", "Free solo tier available", "High-volume client intake & vendor calls"]
+        ]
+      }
+    },
+    {
+      "heading": "Rentman Modular Rate Card: Monthly vs 8% Yearly Discount",
+      "paragraphs": [
+        "Rentman separates its software into building blocks so a small audio warehouse does not pay for full crew rostering or advanced quoting on day one. Every line item below carries an 8% discount when billed annually (multiply monthly rate by 0.92). Notice the exact billing-unit labels in the verified rate card: Inventory specifies per power user, and QR tracking and Quoting specify per user, whereas Crew ($14/$24/$30) and Organize ($14) appear without a per-user suffix. Before committing an enterprise budget, verify directly on Rentman's live calculator whether Crew and Organize apply once per workspace or scale per planner."
+      ],
+      "table": {
+        "headers": ["Rentman Module", "Monthly Rate (USD)", "Annual Effective Rate (-8%)", "Rate-Card Unit Label", "Primary Production Workflow"],
+        "rows": [
+          ["Platform", "$39.00", "$35.88", "Base account / month", "Required workspace core for all Rentman setups"],
+          ["Inventory Standard", "$19.00", "$17.48", "Per power user / month", "Gear database, shortages, and pack lists"],
+          ["Inventory Pro", "$25.00", "$23.00", "Per power user / month", "Advanced equipment planning and tracking"],
+          ["Crew (Tier 1 / 2 / 3)", "$14 / $24 / $30", "$12.88 / $22.08 / $27.60", "Verify tier billing unit", "Crew availability, invites, and shift scheduling"],
+          ["Organize", "$14.00", "$12.88", "Verify tier billing unit", "Projects, calendar, and administrative prep"],
+          ["QR Tracking Add-On", "$9.00", "$8.28", "Per user / month", "Warehouse barcode / QR scan check-in and out"],
+          ["Quoting Add-On", "$9.00", "$8.28", "Per user / month", "Client proposals, quotes, and line-item pricing"]
+        ]
+      }
+    },
+    {
+      "heading": "Crew & Power-User Scaling Matrix (1 to 50 Users)",
+      "paragraphs": [
+        "To compare Rentman fairly against Current RMS and HireHop, the matrix below models three explicit Rentman stacks alongside Current RMS (exact 11-for-12 annual billing and monthly billing) and HireHop Pro (USD approximation, billed GBP plus VAT). Scenario A (Lean) equals Platform ($39) + Inventory Std ($19/user). Scenario B (Mid Ops) equals Platform ($39) + Crew ($14 modeled once) + Organize ($14 modeled once) + (Inventory Std $19 + QR $9 + Quoting $9) per user, or $67 + $37×n monthly. Scenario C (Full AV Pro) equals Platform ($39) + Crew ($30 modeled once) + Organize ($14 modeled once) + (Inventory Pro $25 + QR $9 + Quoting $9) per user, or $83 + $43×n monthly.",
+        "All three Rentman annual columns apply the 8% yearly discount. Remember that if your contract bills Crew or Organize per user instead of once per account, Scenarios B and C will climb accordingly—always request Rentman's exact checkout summary for your user mix."
+      ],
+      "table": {
+        "headers": ["Users", "Rentman A Lean (Ann)", "Rentman B Mid (Ann)", "Rentman C Pro (Ann)", "Rentman C Pro (Mo)", "Current RMS (Ann eff.)", "Current RMS (Mo)", "HireHop Pro (USD)"],
+        "rows": [
+          ["1", "$53.36", "$95.68", "$115.92", "$126.00", "$77.46", "$84.50", "$64"],
+          ["2", "$70.84", "$129.72", "$155.48", "$169.00", "$125.58", "$137.00", "$96"],
+          ["4", "$105.80", "$197.80", "$234.60", "$255.00", "$221.83", "$242.00", "$160"],
+          ["5", "$123.28", "$231.84", "$274.16", "$298.00", "$269.96", "$294.50", "$192"],
+          ["6", "$140.76", "$265.88", "$313.72", "$341.00", "$318.08", "$347.00", "$224"],
+          ["10", "$210.68", "$402.04", "$471.96", "$513.00", "$510.58", "$557.00", "$352"],
+          ["12", "$245.64", "$470.12", "$551.08", "$599.00", "$606.83", "$662.00", "$416"],
+          ["15", "$298.08", "$572.24", "$669.76", "$728.00", "$751.21", "$819.50", "$512"],
+          ["25", "$472.88", "$912.64", "$1,065.36", "$1,158.00", "$1,232.46", "$1,344.50", "$832"],
+          ["35", "$647.68", "$1,253.04", "$1,460.96", "$1,588.00", "$1,713.71", "$1,869.50", "$1,152"],
+          ["50", "$909.88", "$1,763.64", "$2,054.36", "$2,233.00", "$2,435.58", "$2,657.00", "$1,632"]
+        ]
+      },
+      "bullets": [
+        "HireHop Pro beats Rentman Mid B and Rentman Pro C at every single seat count from 1 to 50 because HireHop's $32/extra user sits below Rentman B's $34.04 annual marginal seat rate and Rentman C's $39.56 annual marginal seat rate.",
+        "Conversely, Rentman Lean A ($17.48/power user annual) undercuts HireHop Pro ($32/extra) across the entire table: at 10 seats Rentman Lean A saves $141.32/mo ($1,695.84/yr), and at 50 seats it saves $722.12/mo ($8,665.44/yr).",
+        "A solo operator can also run HireHop Free 1-user Starter ($0/mo) before upgrading to paid seats, cutting year-one overhead to zero while standardizing gear catalogs."
+      ]
+    },
+    {
+      "heading": "Rentman Heavy AV Pro (Scenario C) vs Current RMS Crossover",
+      "paragraphs": [
+        "Small 1-to-5-person AV firms often assume Rentman is automatically cheaper than Current RMS. When you stack Inventory Pro, Crew Tier 3, Organize, QR tracking, and Quoting onto every seat (Scenario C), Current RMS actually wins from 1 through 5 power users on both monthly and annual billing—and Rentman only flips cheaper starting at 6 power users. After seat 6, Rentman's lower marginal seat price widens the gap every time you hire a new producer or warehouse lead."
+      ],
+      "table": {
+        "headers": ["Power Users", "Rentman C (Monthly)", "Current RMS (Monthly)", "Monthly Diff (RM − CRMS)", "Rentman C (Annual eff.)", "Current RMS (Annual eff.)", "Annual Eff. Diff (RM − CRMS)"],
+        "rows": [
+          ["1", "$126.00", "$84.50", "+$41.50", "$115.92", "$77.46", "+$38.46"],
+          ["2", "$169.00", "$137.00", "+$32.00", "$155.48", "$125.58", "+$29.90"],
+          ["4", "$255.00", "$242.00", "+$13.00", "$234.60", "$221.83", "+$12.77"],
+          ["5", "$298.00", "$294.50", "+$3.50", "$274.16", "$269.96", "+$4.20"],
+          ["6 (flip)", "$341.00", "$347.00", "-$6.00", "$313.72", "$318.08", "-$4.36"],
+          ["8", "$427.00", "$452.00", "-$25.00", "$392.84", "$414.33", "-$21.49"],
+          ["10", "$513.00", "$557.00", "-$44.00", "$471.96", "$510.58", "-$38.62"],
+          ["12", "$599.00", "$662.00", "-$63.00", "$551.08", "$606.83", "-$55.75"],
+          ["15", "$728.00", "$819.50", "-$91.50", "$669.76", "$751.21", "-$81.45"],
+          ["25", "$1,158.00", "$1,344.50", "-$186.50", "$1,065.36", "$1,232.46", "-$167.10"],
+          ["35", "$1,588.00", "$1,869.50", "-$281.50", "$1,460.96", "$1,713.71", "-$252.75"],
+          ["50", "$2,233.00", "$2,657.00", "-$424.00", "$2,054.36", "$2,435.58", "-$381.22"]
+        ]
+      }
+    },
+    {
+      "heading": "3% Online Booking Fee vs Flat-Tier Cost by Monthly Online GMV",
+      "paragraphs": [
+        "Booking platforms such as Checkfront ($99/mo + 3% online booking fee) and Rezdy (Foundation $49/mo, Accelerate $99/mo, Expansion $249/mo, each + 3% per online booking) look affordable on low volume because their base fee starts under $100. Once self-serve bookings climb, however, the 3% commission quickly dwarfs the subscription line item. At $50,000/mo in online bookings, the 3% fee alone equals $1,500/mo ($18,000/yr)—more than triple Quipli Core's flat $500/mo rate.",
+        "One major caveat favors Checkfront for invoice-heavy event and wedding vendors: Checkfront waives its 3% fee on offline sales. If your company books $50,000/mo total but only $5,000/mo clears through online self-checkout while $45,000 closes via offline quotes and bank transfers, Checkfront bills $99 + $150 = $249/mo rather than $1,599/mo. Also verify Checkfront's alternative $225/mo listed tier: if that tier waives the 3% fee, it would break even against $99 + 3% at exactly $4,200/mo in online bookings—confirm directly with Checkfront before choosing it."
+      ],
+      "table": {
+        "headers": ["Monthly Online GMV", "3% Fee Alone", "Rezdy Foundation ($49+3%)", "Checkfront / Rezdy Accel ($99+3%)", "Rezdy Expansion ($249+3%)", "Booqable Scale (Ann $149)", "HireHop 5u ($192)", "Quipli Core ($500)"],
+        "rows": [
+          ["$0", "$0.00", "$49.00", "$99.00", "$249.00", "$149.00", "$192.00", "$500.00"],
+          ["$1,000", "$30.00", "$79.00", "$129.00", "$279.00", "$149.00", "$192.00", "$500.00"],
+          ["$2,500", "$75.00", "$124.00", "$174.00", "$324.00", "$149.00", "$192.00", "$500.00"],
+          ["$5,000", "$150.00", "$199.00", "$249.00", "$399.00", "$149.00", "$192.00", "$500.00"],
+          ["$10,000", "$300.00", "$349.00", "$399.00", "$549.00", "$149.00", "$192.00", "$500.00"],
+          ["$20,000", "$600.00", "$649.00", "$699.00", "$849.00", "$149.00", "$192.00", "$500.00"],
+          ["$50,000", "$1,500.00", "$1,549.00", "$1,599.00", "$1,749.00", "$149.00", "$192.00", "$500.00"],
+          ["$100,000", "$3,000.00", "$3,049.00", "$3,099.00", "$3,249.00", "$149.00", "$192.00", "$500.00"]
+        ]
+      }
+    },
+    {
+      "heading": "Exact 3% Commission Break-Even Table",
+      "paragraphs": [
+        "Every row below calculates the exact monthly and annualized online booking GMV where a 3%-commission plan crosses above a 0%-commission flat or seat-priced tool: Break-Even GMV = (Flat Cost − Commission Base) ÷ 0.03. Note that card-processing fees (such as gateway charges like Authorize.net's 2.9% + $0.30 plus $25/mo) sit outside software booking fees and apply regardless of which rental platform you pick."
+      ],
+      "table": {
+        "headers": ["3% Plan vs 0% Flat/Seat Baseline", "Monthly Fee Gap", "Break-Even Online GMV / Mo", "Annualized Break-Even GMV", "Cost Delta at $20k/mo Online GMV"],
+        "rows": [
+          ["Rezdy Foundation ($49+3%) vs Booqable Grow ann ($69)", "$20.00", "$666.67", "$8,000.00", "Rezdy +$580.00/mo"],
+          ["Rezdy Foundation ($49+3%) vs Reservety Pro ($99)", "$50.00", "$1,666.67", "$20,000.00", "Rezdy +$550.00/mo"],
+          ["Checkfront / Rezdy Accel ($99+3%) vs Booqable Scale ann ($149)", "$50.00", "$1,666.67", "$20,000.00", "CF/Rz +$550.00/mo"],
+          ["Checkfront / Rezdy Accel ($99+3%) vs Booqable Scale mo ($187)", "$88.00", "$2,933.33", "$35,200.00", "CF/Rz +$512.00/mo"],
+          ["Checkfront / Rezdy Accel ($99+3%) vs HireHop 5u ($192)", "$93.00", "$3,100.00", "$37,200.00", "CF/Rz +$507.00/mo"],
+          ["Checkfront / Rezdy Accel ($99+3%) vs HireHop 10u ($352)", "$253.00", "$8,433.33", "$101,200.00", "CF/Rz +$347.00/mo"],
+          ["Checkfront / Rezdy Accel ($99+3%) vs EZRentOut Growth ($399)", "$300.00", "$10,000.00", "$120,000.00", "CF/Rz +$300.00/mo"],
+          ["Checkfront / Rezdy Accel ($99+3%) vs Quipli Core ($500)", "$401.00", "$13,366.67", "$160,400.00", "CF/Rz +$199.00/mo"],
+          ["Rezdy Foundation ($49+3%) vs EZRentOut Growth ($399)", "$350.00", "$11,666.67", "$140,000.00", "Rezdy +$250.00/mo"],
+          ["Rezdy Expansion ($249+3%) vs Quipli Core ($500)", "$251.00", "$8,366.67", "$100,400.00", "Rezdy +$349.00/mo"]
+        ]
+      }
+    },
+    {
+      "heading": "Scheduling, Gear-Fitting Calendars, Crew Rosters & Quote-Only Benchmarks",
+      "paragraphs": [
+        "Most event and AV companies waste money buying full rental-ERP seats for salespeople who only schedule bridal consultations, venue walk-throughs, or camera-package fittings, or for part-time warehouse hands who only need shift rosters. Offloading consultations to dedicated scheduling tools and shifts to lightweight roster apps keeps expensive ERP licenses focused on dispatchers and inventory managers."
+      ],
+      "table": {
+        "headers": ["Seats", "Setmore Pro (Ann / Mo) [1]", "SavvyCal Basic (Ann / Mo)", "Cal.com Teams / Orgs [1]", "Calendly Std / Teams [1]", "Optional Crew Roster Ref. [2]"],
+        "rows": [
+          ["1", "$0 (free ≤4u)", "$10 / $12", "$0 free / $28", "$0 free / $16", "When I Work: $2.50–$8"],
+          ["2", "$0 (free ≤4u)", "$20 / $24", "$24 / $56", "$20 / $32", "When I Work: $5–$16"],
+          ["4", "$0 (free ≤4u)", "$40 / $48", "$48 / $112", "$40 / $64", "When I Work: $10–$32"],
+          ["6", "$30 / $72", "$60 / $72", "$72 / $168", "$60 / $96", "Deputy: $30–$54"],
+          ["10", "$50 / $120", "$100 / $120", "$120 / $280", "$100 / $160", "WIW $25–$80; Dep $50–$90"],
+          ["15", "$75 / $180", "$150 / $180", "$180 / $420", "$150 / $240", "WIW $37.50–$120; Dep $75–$135"],
+          ["25", "$125 / $300", "$250 / $300", "$300 / $700", "$250 / $400", "WIW $62.50–$200; Dep $125–$225"]
+        ]
+      },
+      "bullets": [
+        "Note [1]: Setmore is free up to 4 users and bills Pro at $5/user/mo annual ($12 monthly); Cal.com is free for individuals, $12/user/mo Teams, $28/user/mo Organizations; Calendly has a free tier, $10/seat/mo Standard, $16/seat/mo Teams. For a flat-tier showroom calendar, Acuity Scheduling runs $16/$20 (Starter), $27/$34 (Standard), and $55/$69 (Premium) monthly on annual/monthly billing.",
+        "Note [2]: Optional warehouse and event shift-roster references include When I Work ($2.50 Essentials, $5 Pro, $8 Premium per user/mo) and Deputy ($5 Core, $6.50 Ops, $9 Pro per user/mo). Assigning part-time load-in staff to shift tools instead of full rental-ERP seats keeps annual software overhead predictable during peak summer festival months.",
+        "Hybrid booking check: for wedding, tent, and corporate AV firms that take 80% of orders by invoice and only 20% online, a $50,000/mo revenue month puts only $10,000/mo through Checkfront's 3% online meter ($99 + $300 = $399/mo total). Compare that directly against your true online payment mix before migrating off a booking system.",
+        "Quote-only event, AV, tour, and peer-to-peer benchmarks present in GearGrouse without public USD rate cards: Rentopian (event/party rental), RW Elephant (boutique decor & prop rental), Flex Rental Solutions (AV & touring production), FareHarbor and Peek Pro (tours/activities/online booking), and ShareGrid and Wedio (camera/cinema peer-to-peer marketplaces). Request written fee disclosures—especially customer-facing booking fees and host/renter marketplace commissions—before comparing them against published SaaS tables."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When is Rentman cheaper than Current RMS for a full AV production stack?",
+      "a": "Even with a heavy stack (Platform $39 + Inventory Pro $25/pu + Crew $30 + Organize $14 + QR $9/u + Quoting $9/u, assuming Crew and Organize are billed once), Rentman beats Current RMS starting at 6 power users: $341 vs $347 monthly, and $313.72 vs $318.08 on annual billing. Below 6 users, Current RMS is cheaper under that heavy module mix. On a lean Rentman build (Platform + Inventory Std), Rentman is cheaper than Current RMS at every seat count from 1 to 50."
+    },
+    {
+      "q": "Should I verify how Rentman bills its Crew and Organize modules?",
+      "a": "Yes. Rentman's summary rate card clearly attaches per-power-user pricing to Inventory ($19 Std / $25 Pro) and per-user pricing to QR tracking ($9) and Quoting ($9), while listing Crew ($14/$24/$30) and Organize ($14) without a per-user suffix. Always confirm on Rentman's checkout calculator whether Crew and Organize apply once per workspace or multiply by user count."
+    },
+    {
+      "q": "How fast does Checkfront's 3% online booking fee exceed a 0%-commission tool?",
+      "a": "Fast if orders clear online. Checkfront ($99/mo + 3% online) ties Booqable Scale annual ($149/mo) at $1,666.67/mo in online bookings, ties HireHop 5 users ($192/mo) at $3,100/mo, and ties EZRentOut Growth ($399/mo) at $10,000/mo. However, Checkfront waives the 3% fee on offline sales—making it much cheaper for invoice-first event companies than for self-serve web rental shops."
+    },
+    {
+      "q": "What is the difference between Checkfront and Rezdy pricing?",
+      "a": "Checkfront starts at $99/mo + 3% online booking fee (offline sales free) and also lists an alternative $225/mo tier. Rezdy offers three base tiers—Foundation $49/mo, Accelerate $99/mo, and Expansion $249/mo—each plus 3% per online booking. At $10,000/mo in online bookings, Rezdy Foundation totals $349/mo, Checkfront or Rezdy Accelerate totals $399/mo, and Rezdy Expansion totals $549/mo."
+    },
+    {
+      "q": "How does HireHop compare to Rentman and Current RMS at 10 users?",
+      "a": "At 10 users, HireHop Pro is approximately $352/mo (billed in GBP £46 first / £23 extra + VAT). That sits $158.58/mo below Current RMS annual effective ($510.58/mo) and $119.96/mo below Rentman's heavy Scenario C annual stack ($471.96/mo), though $141.32/mo above Rentman's lean Scenario A annual build ($210.68/mo)."
+    },
+    {
+      "q": "Which scheduling tool is cheapest for a 4-person vs 10-person showroom team?",
+      "a": "At 4 users, Setmore is free ($0/mo). At 10 users, Setmore Pro annual is $50/mo ($120 monthly), SavvyCal Basic annual is $100/mo ($120 monthly), Calendly Standard is $100/mo, and Cal.com Teams is $120/mo. If you prefer flat account pricing instead of per-seat licensing, check Acuity Scheduling ($16/$27/$55 annual)."
+    },
+    {
+      "q": "Why are Rentopian, RW Elephant, Flex, FareHarbor, Peek Pro, ShareGrid, and Wedio marked quote-only?",
+      "a": "None of those seven platforms publish a standard USD SaaS rate table comparable directly against flat monthly plans—some require custom quotes and others use commission or marketplace fee structures. GearGrouse marks them quote-only rather than inventing estimates."
+    },
+    {
+      "q": "Does event or AV rental software satisfy staging safety, electrical, or waiver legal requirements?",
+      "a": "No. Software organizes quotes, load-out lists, schedules, and PDFs. It never constitutes OSHA/LOLER/PUWER inspection certification, rigging or equipment safety sign-off, commercial liability or damage-waiver legal advice, insurance underwriting, DOT/fleet compliance certification, or PCI-DSS sign-off."
+    }
+  ],
+  "sources": [
+    { "label": "Rentman Pricing", "url": "https://rentman.io/pricing" },
+    { "label": "Current RMS Pricing", "url": "https://www.current-rms.com/pricing/" },
+    { "label": "HireHop Pricing", "url": "https://www.hirehop.com/pricing/" },
+    { "label": "Checkfront Pricing", "url": "https://www.checkfront.com/pricing/" },
+    { "label": "Rezdy Pricing", "url": "https://rezdy.com/pricing/" },
+    { "label": "Booqable Pricing", "url": "https://booqable.com/pricing/" },
+    { "label": "Reservety Pricing", "url": "https://www.reservety.com/pricing/" },
+    { "label": "EZRentOut Pricing", "url": "https://www.ezrentout.com/pricing/" },
+    { "label": "Quipli Pricing", "url": "https://www.quipli.com/pricing/" },
+    { "label": "Acuity Scheduling Pricing", "url": "https://acuityscheduling.com/pricing" },
+    { "label": "Setmore Pricing", "url": "https://www.setmore.com/pricing" },
+    { "label": "SavvyCal Pricing", "url": "https://savvycal.com/pricing" },
+    { "label": "Cal.com Pricing", "url": "https://cal.com/pricing" },
+    { "label": "Calendly Pricing", "url": "https://calendly.com/pricing" },
+    { "label": "Deputy Pricing", "url": "https://www.deputy.com/pricing" },
+    { "label": "When I Work Pricing", "url": "https://wheniwork.com/pricing" }
+  ]
+}

@@ -1,0 +1,14 @@
+allowBuilds:
+  esbuild: true
+  sharp: true
+  workerd: true
+minimumReleaseAgeExclude:
+  - '@fontsource-variable/inter@6.0.0'
+  - '@fontsource-variable/plus-jakarta-sans@6.0.0'
+  - '@fontsource/jetbrains-mono@6.0.0'
+  - '@fontsource-variable/bricolage-grotesque@6.0.0'
+  - '@fontsource-variable/dm-sans@6.0.0'
+  - '@fontsource/ibm-plex-mono@6.0.0'
+  - '@fontsource-variable/public-sans@6.0.0'
+  - '@fontsource-variable/sora@6.0.0'
+  - '@fontsource/fira-code@6.0.0'

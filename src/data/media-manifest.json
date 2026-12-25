@@ -1,0 +1,932 @@
+{
+  "quipli": {
+    "logo": "/media/items/logos/quipli.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/quipli.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "reservety": {
+    "logo": "/media/items/logos/reservety.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/reservety.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "booqable": {
+    "logo": "/media/items/logos/booqable.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/booqable.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ezrentout": {
+    "logo": "/media/items/logos/ezrentout.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/ezrentout.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "current-rms": {
+    "logo": "/media/items/logos/current-rms.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/current-rms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "twice-commerce": {
+    "logo": "/media/items/logos/twice-commerce.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/twice-commerce.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "point-of-rental": {
+    "logo": "/media/items/logos/point-of-rental.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/point-of-rental.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hirehop": {
+    "logo": "/media/items/logos/hirehop.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/hirehop.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "texada": {
+    "logo": "/media/items/logos/texada.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/texada.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "intempo": {
+    "logo": "/media/items/logos/intempo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/intempo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wynne": {
+    "logo": "/media/items/logos/wynne.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/wynne.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentrax": {
+    "logo": "/media/items/logos/rentrax.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/rentrax.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "syrinx": {
+    "logo": "/media/items/logos/syrinx.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/syrinx.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "insphire": {
+    "logo": "/media/items/logos/insphire.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/insphire.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "raken": {
+    "logo": "/media/items/logos/raken.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/raken.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "record360": {
+    "logo": "/media/items/logos/record360.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/record360.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gearbox": {
+    "logo": "/media/items/logos/gearbox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gearbox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentall": {
+    "logo": "/media/items/logos/rentall.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/rentall.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "b2b-rental": {
+    "logo": "/media/items/logos/b2b-rental.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/b2b-rental.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "firmalyze": {
+    "logo": "/media/items/logos/firmalyze.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/firmalyze.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yo-rent": {
+    "logo": "/media/items/logos/yo-rent.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/yo-rent.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clue-insights": {
+    "logo": "/media/items/logos/clue-insights.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/clue-insights.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hcss": {
+    "logo": "/media/items/logos/hcss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hcss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fleetio-gg": {
+    "logo": "/media/items/logos/fleetio-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fleetio-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trackunit": {
+    "logo": "/media/items/logos/trackunit.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/trackunit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tenna": {
+    "logo": "/media/items/logos/tenna.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tenna.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "samsara-gg": {
+    "logo": "/media/items/logos/samsara-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/samsara-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hapn": {
+    "logo": "/media/items/logos/hapn.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hapn.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "airgain-rent": {
+    "logo": "/media/items/logos/airgain-rent.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/airgain-rent.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "teletrac": {
+    "logo": "/media/items/logos/teletrac.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/teletrac.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "verizon-connect": {
+    "logo": "/media/items/logos/verizon-connect.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/verizon-connect.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kerridge": {
+    "logo": "/media/items/logos/kerridge.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kerridge.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentman": {
+    "logo": "/media/items/logos/rentman.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rentman.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "equipmentshare": {
+    "logo": "/media/items/logos/equipmentshare.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/equipmentshare.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rw-elephant": {
+    "logo": "/media/items/logos/rw-elephant.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rw-elephant.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentopian": {
+    "logo": "/media/items/logos/rentopian.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rentopian.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "flex-rental": {
+    "logo": "/media/items/logos/flex-rental.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/flex-rental.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "intellievent": {
+    "logo": "/media/items/logos/intellievent.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/intellievent.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lasso-av": {
+    "logo": "/media/items/logos/lasso-av.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lasso-av.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tapgoods": {
+    "logo": "/media/items/logos/tapgoods.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tapgoods.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "event-pro": {
+    "logo": "/media/items/logos/event-pro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/event-pro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "checkfront-gg": {
+    "logo": "/media/items/logos/checkfront-gg.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/checkfront-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fareharbor-gg": {
+    "logo": "/media/items/logos/fareharbor-gg.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/fareharbor-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "event-rentals": {
+    "logo": "/media/items/logos/event-rentals.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/event-rentals.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rezdy-gg": {
+    "logo": "/media/items/logos/rezdy-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rezdy-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "boothbook": {
+    "logo": "/media/items/logos/boothbook.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/boothbook.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "peek-pro": {
+    "logo": "/media/items/logos/peek-pro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/peek-pro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bokun-gg": {
+    "logo": "/media/items/logos/bokun-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bokun-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "setmore-gg": {
+    "logo": "/media/items/logos/setmore-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/setmore-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "acuity-gg": {
+    "logo": "/media/items/logos/acuity-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/acuity-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "savvycal-gg": {
+    "logo": "/media/items/logos/savvycal-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/savvycal-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bookeo-gg": {
+    "logo": "/media/items/logos/bookeo-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bookeo-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cal-com-gg": {
+    "logo": "/media/items/logos/cal-com-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cal-com-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "prism-fm": {
+    "logo": "/media/items/logos/prism-fm.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/prism-fm.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zaui-gg": {
+    "logo": "/media/items/logos/zaui-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zaui-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tripleseat": {
+    "logo": "/media/items/logos/tripleseat.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tripleseat.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "allseated": {
+    "logo": "/media/items/logos/allseated.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/allseated.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "socialtables": {
+    "logo": "/media/items/logos/socialtables.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/socialtables.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "planningpod": {
+    "logo": "/media/items/logos/planningpod.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/planningpod.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "calendly-gg": {
+    "logo": "/media/items/logos/calendly-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/calendly-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ers-rental": {
+    "logo": "/media/items/logos/ers-rental.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/ers-rental.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "snipeit-hosted": {
+    "logo": "/media/items/logos/snipeit-hosted.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/snipeit-hosted.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shelf-cloud": {
+    "logo": "/media/items/logos/shelf-cloud.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shelf-cloud.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sortly-gg": {
+    "logo": "/media/items/logos/sortly-gg.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sortly-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wedio": {
+    "logo": "/media/items/logos/wedio.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/wedio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sharegrid": {
+    "logo": "/media/items/logos/sharegrid.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sharegrid.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "upkeep-gg": {
+    "logo": "/media/items/logos/upkeep-gg.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/upkeep-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inflow-gg": {
+    "logo": "/media/items/logos/inflow-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/inflow-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fiix-gg": {
+    "logo": "/media/items/logos/fiix-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fiix-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "maintainx-gg": {
+    "logo": "/media/items/logos/maintainx-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/maintainx-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "limble-gg": {
+    "logo": "/media/items/logos/limble-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/limble-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "optimoroute-gg": {
+    "logo": "/media/items/logos/optimoroute-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/optimoroute-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "routific-gg": {
+    "logo": "/media/items/logos/routific-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/routific-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "circuit-gg": {
+    "logo": "/media/items/logos/circuit-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/circuit-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "asset-panda": {
+    "logo": "/media/items/logos/asset-panda.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/asset-panda.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "itemit": {
+    "logo": "/media/items/logos/itemit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/itemit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sharemytoolbox": {
+    "logo": "/media/items/logos/sharemytoolbox.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sharemytoolbox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wasp-barcode": {
+    "logo": "/media/items/logos/wasp-barcode.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/wasp-barcode.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "milwaukee-onekey": {
+    "logo": "/media/items/logos/milwaukee-onekey.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/milwaukee-onekey.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ezoffice": {
+    "logo": "/media/items/logos/ezoffice.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/ezoffice.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "toolwatch": {
+    "logo": "/media/items/logos/toolwatch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/toolwatch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fishbowl": {
+    "logo": "/media/items/logos/fishbowl.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fishbowl.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cin7-gg": {
+    "logo": "/media/items/logos/cin7-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cin7-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "katana-gg": {
+    "logo": "/media/items/logos/katana-gg.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/katana-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "onfleet-gg": {
+    "logo": "/media/items/logos/onfleet-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/onfleet-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zoho-inventory": {
+    "logo": "/media/items/logos/zoho-inventory.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zoho-inventory.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dispatchtrack": {
+    "logo": "/media/items/logos/dispatchtrack.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dispatchtrack.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bringg-gg": {
+    "logo": "/media/items/logos/bringg-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bringg-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "samsara-maint": {
+    "logo": "/media/items/logos/samsara-maint.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/samsara-maint.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "geotab-gg": {
+    "logo": "/media/items/logos/geotab-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/geotab-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "emaint": {
+    "logo": "/media/items/logos/emaint.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/emaint.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smartwaiver": {
+    "logo": "/media/items/logos/smartwaiver.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/smartwaiver.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hippo-cmms": {
+    "logo": "/media/items/logos/hippo-cmms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hippo-cmms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "waiverforever": {
+    "logo": "/media/items/logos/waiverforever.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/waiverforever.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fracttal": {
+    "logo": "/media/items/logos/fracttal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fracttal.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "otterwaiver": {
+    "logo": "/media/items/logos/otterwaiver.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/otterwaiver.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pandadoc-gg": {
+    "logo": "/media/items/logos/pandadoc-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pandadoc-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docusign-gg": {
+    "logo": "/media/items/logos/docusign-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docusign-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dropbox-sign-gg": {
+    "logo": "/media/items/logos/dropbox-sign-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dropbox-sign-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "waiversign": {
+    "logo": "/media/items/logos/waiversign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/waiversign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "authnet-gg": {
+    "logo": "/media/items/logos/authnet-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/authnet-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clover-gg": {
+    "logo": "/media/items/logos/clover-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/clover-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lightspeed-gg": {
+    "logo": "/media/items/logos/lightspeed-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lightspeed-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stripe-gg": {
+    "logo": "/media/items/logos/stripe-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stripe-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shopify-pos-gg": {
+    "logo": "/media/items/logos/shopify-pos-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shopify-pos-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "taxjar-gg": {
+    "logo": "/media/items/logos/taxjar-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/taxjar-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "xero-gg": {
+    "logo": "/media/items/logos/xero-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/xero-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "square-pos-gg": {
+    "logo": "/media/items/logos/square-pos-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/square-pos-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "avalara-gg": {
+    "logo": "/media/items/logos/avalara-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/avalara-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "simpletexting-gg": {
+    "logo": "/media/items/logos/simpletexting-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/simpletexting-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "slicktext-gg": {
+    "logo": "/media/items/logos/slicktext-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/slicktext-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailchimp-gg": {
+    "logo": "/media/items/logos/mailchimp-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailchimp-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brevo-gg": {
+    "logo": "/media/items/logos/brevo-gg.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/brevo-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "helpscout-gg": {
+    "logo": "/media/items/logos/helpscout-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/helpscout-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zendesk-gg": {
+    "logo": "/media/items/logos/zendesk-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zendesk-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "crisp-gg": {
+    "logo": "/media/items/logos/crisp-gg.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/crisp-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dialpad-gg": {
+    "logo": "/media/items/logos/dialpad-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dialpad-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quo-gg": {
+    "logo": "/media/items/logos/quo-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/quo-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nextiva-gg": {
+    "logo": "/media/items/logos/nextiva-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nextiva-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quickbooks-gg": {
+    "logo": "/media/items/logos/quickbooks-gg.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/quickbooks-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "deputy-gg": {
+    "logo": "/media/items/logos/deputy-gg.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/deputy-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "homebase-gg": {
+    "logo": "/media/items/logos/homebase-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/homebase-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wheniwork-gg": {
+    "logo": "/media/items/logos/wheniwork-gg.png",
+    "logoSource": "ddg-favicon",
+    "preview": "/media/items/previews/wheniwork-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "slack-gg": {
+    "logo": "/media/items/logos/slack-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/slack-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "notion-gg": {
+    "logo": "/media/items/logos/notion-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/notion-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "airtable-gg": {
+    "logo": "/media/items/logos/airtable-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/airtable-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "linear-gg": {
+    "logo": "/media/items/logos/linear-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/linear-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zapier-gg": {
+    "logo": "/media/items/logos/zapier-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zapier-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "make-gg": {
+    "logo": "/media/items/logos/make-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/make-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "framer-gg": {
+    "logo": "/media/items/logos/framer-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/framer-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "webflow-gg": {
+    "logo": "/media/items/logos/webflow-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/webflow-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "podium-gg": {
+    "logo": "/media/items/logos/podium-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/podium-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "birdeye-gg": {
+    "logo": "/media/items/logos/birdeye-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/birdeye-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nicejob-gg": {
+    "logo": "/media/items/logos/nicejob-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nicejob-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "loom-gg": {
+    "logo": "/media/items/logos/loom-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/loom-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pipedrive-gg": {
+    "logo": "/media/items/logos/pipedrive-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pipedrive-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "listmonk-oss": {
+    "logo": "/media/items/logos/listmonk-oss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/listmonk-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "krayin-crm-oss": {
+    "logo": "/media/items/logos/krayin-crm-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/krayin-crm-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docuseal-oss": {
+    "logo": "/media/items/logos/docuseal-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docuseal-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docmost-oss": {
+    "logo": "/media/items/logos/docmost-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docmost-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "snipe-it-oss": {
+    "logo": "/media/items/logos/snipe-it-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/snipe-it-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inventree-oss": {
+    "logo": "/media/items/logos/inventree-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/inventree-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "homebox-oss": {
+    "logo": "/media/items/logos/homebox-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/homebox-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hubspot-gg": {
+    "logo": "/media/items/logos/hubspot-gg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hubspot-gg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zammad-oss": {
+    "logo": "/media/items/logos/zammad-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zammad-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "killbill-oss": {
+    "logo": "/media/items/logos/killbill-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/killbill-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "freescout-oss": {
+    "logo": "/media/items/logos/freescout-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/freescout-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "plunk-oss": {
+    "logo": "/media/items/logos/plunk-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/plunk-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "part-db-oss": {
+    "logo": "/media/items/logos/part-db-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/part-db-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "solidinvoice-oss": {
+    "logo": "/media/items/logos/solidinvoice-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/solidinvoice-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "atlas-cmms-oss": {
+    "logo": "/media/items/logos/atlas-cmms-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/atlas-cmms-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "easyappointments-oss": {
+    "logo": "/media/items/logos/easyappointments-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/easyappointments-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "librebooking-oss": {
+    "logo": "/media/items/logos/librebooking-oss.png",
+    "logoSource": "ddg-favicon",
+    "preview": "/media/items/previews/librebooking-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "seatsurfing-oss": {
+    "logo": "/media/items/logos/seatsurfing-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/seatsurfing-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "classroombookings-oss": {
+    "logo": "/media/items/logos/classroombookings-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/classroombookings-oss.jpg",
+    "previewSource": "live-screenshot"
+  }
+}

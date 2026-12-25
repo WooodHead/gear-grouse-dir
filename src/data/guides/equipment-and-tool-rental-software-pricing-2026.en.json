@@ -1,0 +1,223 @@
+{
+  "slug": "equipment-and-tool-rental-software-pricing-2026",
+  "title": "Equipment & Tool Rental Software Pricing Guide (2026)",
+  "subtitle": "Rate-card breakdowns, seat-scaling tables, transaction-band thresholds, and break-even math across Booqable, EZRentOut, Quipli, Rentrax, Reservety, HireHop, TWICE Commerce, and quote-only fleet ERPs.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. NOT equipment safety, OSHA/LOLER/PUWER inspection certification, commercial rental liability or damage-waiver legal advice, insurance underwriting, DOT/fleet compliance certification, or PCI-DSS sign-off.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Which Pricing Structure Fits Your Rental Yard",
+      "paragraphs": [
+        "Equipment and tool rental software buyers face four distinct billing models in 2026: flat tier pricing (Booqable, Reservety, Quipli), base-plus-seat pricing (EZRentOut, HireHop, Current RMS), transaction-banded unlimited-user pricing (Rentrax), and non-USD percentage-plus-base or custom enterprise quotes (TWICE Commerce, Point of Rental, Texada Software, Wynne Systems, InTempo Software). Picking the wrong billing structure costs independent yards thousands of dollars per year as staff headcount, counter terminals, or monthly booking volume grows.",
+        "This guide uses verified 2026 rate cards from GearGrouse's 155-item catalog (51 modeled USD commercial and freemium tools, 18 clean-SPDX open-source repositories, and 86 quote-only or non-USD entries, with 33 items inside the rental-erp category). Every figure, tier ceiling, seat surcharge, and HTTPS source link comes directly from published vendor rate pages captured on 2026-12-25.",
+        "Three quick conclusions emerge from the math before you request a single sales demo:"
+      ],
+      "bullets": [
+        "Lean shops (1 to 6 seats) save the most with Booqable ($29 or $69/mo annual, 0% commission), Reservety ($59 or $99/mo flat, 0% commission), or HireHop Free 1-user Starter ($0/mo) and low-seat Pro plans ($64 first user plus $32 per extra user).",
+        "Single-location yards hit a sharp flip at 10 seats: EZRentOut Growth ($399/mo annual for 4 seats plus $20 per extra seat) rises to $519/mo ($6,228/yr) at 10 seats, overtaking Quipli Core's unlimited-user single-location rate of $500/mo effective ($6,000/yr). At 15 seats, HireHop Pro ($512/mo) also passes Quipli Core.",
+        "High-headcount, multi-location fleets must separate seat cost from branch cost: EZRentOut Premium includes 2 locations at $499/mo (6 seats included), whereas 2 locations on Quipli Core total $12,000/yr ($1,000/mo). On a 2-branch comparison, EZRentOut Premium stays cheaper up to 31 seats ($999/mo) and crosses above 2-location Quipli Core at 32 seats ($1,019/mo)."
+      ]
+    },
+    {
+      "heading": "2026 Verified Rate-Card Overview Across Core Rental Platforms",
+      "paragraphs": [
+        "Before modeling headcount or transaction bands, line up each vendor's exact published billing unit. Vendors rarely price the same way: one includes unlimited inventory and orders with a capped seat bundle, another charges per extra login, and a third charges per monthly transaction with unlimited users. Comparing base headlines alone hides steep renewal jumps.",
+        "Current RMS is included below as a secondary per-seat reference point because many tool, AV, and general hire yards cross-shop it against HireHop and EZRentOut. Quote-only enterprise vendors remain inside GearGrouse's directory as live market references without invented USD pricing."
+      ],
+      "table": {
+        "headers": ["Vendor", "Billing Model", "Published 2026 Entry & Tiers", "Included Users / Volume", "Key Variable Fees & Notes"],
+        "rows": [
+          ["Booqable", "Flat tier (0% commission)", "Annual: $29 / $69 / $149 mo; Monthly: $35 / $87 / $187 mo", "Start; Grow (5 extra users); Scale (10 extra users)", "Website +$19/mo; Mobile POS +$9/user/mo; unlimited items & orders"],
+          ["EZRentOut", "Base + seat (annual)", "Growth $399/mo ($4,788/yr); Premium $499/mo ($5,988/yr); Enterprise custom", "Growth: 4 users, 1 loc; Premium: 6 users, 2 locs", "+$20/user/mo beyond included seats; unlimited items & orders"],
+          ["Quipli", "Flat per location (annual)", "Core $6,000/yr/loc ($500/mo eff.); Plus $10,000/yr/loc ($833.33/mo eff.)", "Unlimited users per paid location", "Onboarding & 7-day US support included"],
+          ["Rentrax", "Transaction-banded flat", "Starter $29; Growth $169; Advanced $449; Premium $999 mo", "Unlimited users; 30 / 250 / 1,000 / 3,000 tx incl.", "Extra tx: $0.80 / $0.50 / $0.30 / $0.20; Starter capped at $10k/mo rev"],
+          ["Reservety", "Flat tier (0% commission)", "Starter $59/mo; Pro $99/mo", "Unlimited items; confirm team seat limits", "Custom site setup incl.; smart lock 3 devices incl., then $5/dev/mo"],
+          ["HireHop", "Freemium base + seat", "Free 1-user Starter; Pro approx USD $64 first + $32/extra/mo", "1 user on Free; 10 Pro users = $352/mo", "Billed in GBP (£46 / £23 + VAT); verify FX & VAT exposure"],
+          ["Current RMS", "Base + seat (reference)", "Annual eff.: $77.46 first + $48.13/extra; Monthly: $84.50 + $52.50/extra", "Per-user license; 1 month free billed annually", "First user annual total $929.50/yr"],
+          ["TWICE Commerce", "EUR base + % GMV", "EUR €199/loc/mo + 1.5%", "Per-location EUR license", "Non-USD rate card & % transaction fee; no USD FX assumed"],
+          ["Point of Rental", "Quote-only", "No public USD rate table", "Custom fleet/branch scope", "Verify multi-branch ERP fees, onboarding, and hardware"],
+          ["Texada Software", "Quote-only", "No public USD rate table", "Custom heavy-equipment scope", "Confirm dealer, telematics, and service-bay module costs"],
+          ["Wynne Systems", "Quote-only", "No public USD rate table", "Custom enterprise scope", "Typically negotiated per branch, volume, and implementation"],
+          ["InTempo Software", "Quote-only", "No public USD rate table", "Custom rental ERP scope", "Request written annual escalation and support-tier terms"]
+        ]
+      }
+    },
+    {
+      "heading": "Vendor-by-Vendor Breakdown: Strengths, Limits, and Fine Print",
+      "paragraphs": [
+        "Booqable targets small and midsize rental shops that want fast online checkout without booking commissions. Its three published tiers—Start ($29/mo annual, $35/mo monthly), Grow ($69/mo annual, $87/mo monthly), and Scale ($149/mo annual, $187/mo monthly)—include unlimited inventory items and unlimited orders at 0% commission. Two optional add-ons frequently push actual invoices higher than the headline price: Website costs +$19/mo and Mobile POS costs +$9/user/mo. Notice also the rate-card phrasing for team counts: Grow specifies 5 extra users and Scale specifies 10 extra users. If your owner account sits outside those extra slots, Grow covers 6 total seats and Scale covers 11 total seats; verify directly with Booqable if your shop needs more than 11 logins.",
+        "EZRentOut bridges mid-market tool cribs, general equipment yards, and multi-department teams that track both serial-numbered assets and counter rentals. Growth runs $399/mo billed annually ($4,788/yr), covering 4 users and 1 location. Premium runs $499/mo billed annually ($5,988/yr), covering 6 users and 2 locations. Every additional seat above the included allowance adds $20/user/mo on both tiers. Unlimited inventory and orders remove SKU-cliff surprises, making EZRentOut predictable for high-SKU contractor yards with lean front-desk teams. Enterprise is custom quoted for larger multi-branch networks.",
+        "Quipli prices strictly by location rather than headcount, aimed squarely at heavy equipment and contractor yards where yard hands, dispatchers, mechanics, and counter reps all need logins. Core costs $6,000/yr per location ($500.00/mo effective), and Plus costs $10,000/yr per location ($833.33/mo effective). Both plans include unlimited users, onboarding, and 7-day US support. Because there is no per-seat meter, Quipli rewards single-branch yards that hand accounts to every driver and shop tech—and conversely penalizes small-headcount multi-branch operators that pay a full $6,000/yr or $10,000/yr at every satellite yard.",
+        "Rentrax takes the opposite path from seat licensing: every plan—Starter ($29/mo), Growth ($169/mo), Advanced ($449/mo), and Premium ($999/mo)—includes unlimited users and prices by monthly transaction volume. Starter covers 30 transactions (and caps monthly revenue at $10,000), then bills $0.80 per extra transaction. Growth covers 250 transactions ($0.50 extra), Advanced covers 1,000 transactions ($0.30 extra), and Premium covers 3,000 transactions ($0.20 extra). Low-ticket, high-turn tool and bike shops must audit seasonal peak months carefully, because one busy summer month can push Starter or Growth invoices sharply higher through overage fees.",
+        "Reservety keeps published pricing remarkably simple: Starter at $59/mo and Pro at $99/mo, with unlimited items, 0% commission, and custom site setup included. For unattended pickup lockers, key boxes, or self-serve trailer yards, Reservety includes 3 smart-lock devices and then bills $5/device/mo. That extra hardware meter stays modest for small shops (10 locks add $35/mo; 20 locks add $85/mo), yet multi-bay locker operators should model smart-lock fees alongside their base tier. Always confirm seat limits and contract rules in writing since Reservety's summary rate card does not publish a per-seat surcharge.",
+        "HireHop offers one of the lowest entry points for serious rental ERP features: a Free 1-user Starter tier at $0/mo, followed by Pro at approximately $64/mo for the first user plus $32/mo per extra user (10 users total roughly $352/mo). Crucially, HireHop bills in British Pounds (£46 first user and £23 per extra user, plus VAT). US and international buyers must factor in currency conversion movement, card foreign-transaction fees, and applicable VAT treatment when comparing HireHop against fixed-USD quotes.",
+        "For broader context across the heavy equipment market, enterprise yards frequently evaluate Point of Rental, Texada Software, Wynne Systems, and InTempo Software alongside TWICE Commerce. None of those four North American legacy/enterprise platforms publish a public USD rate card—all require vendor scoping quotes. TWICE Commerce publishes a EUR rate card (€199/location/mo plus 1.5%), which is sensitive to monthly booking volume rather than staff seats."
+      ]
+    },
+    {
+      "heading": "Worked Fleet & Seat Scaling Matrix (1 to 50 Users)",
+      "paragraphs": [
+        "The table below computes monthly software cost in USD across 11 standard team sizes: 1, 2, 4, 5, 6, 10, 12, 15, 25, 35, and 50 users. All annual-billed plans show their effective monthly rate (total annual invoice divided by 12). Booqable columns reflect owner plus 5 extra users (6 total) on Grow and owner plus 10 extra users (11 total) on Scale; cells above 11 users require direct verification with Booqable rather than an assumed fee.",
+        "Quipli figures represent 1 location only—double them for a 2-branch comparison. HireHop Starter shows $0 at 1 seat (free tier); seats 2 through 50 use the Pro USD approximation ($64 + $32 per extra seat, excluding VAT and FX movement). Current RMS annual effective numbers use the exact 11-for-12 invoice formula ((84.50 + 52.50 × extra seats) × 11 / 12), which differs by a few cents from summing rounded per-seat figures."
+      ],
+      "table": {
+        "headers": ["Seats", "Booqable (Ann / Mo)", "EZRentOut Growth (1 loc)", "EZRentOut Premium (2 loc)", "Quipli Core (1 loc)", "Quipli Plus (1 loc)", "HireHop (Free/Pro USD)", "Current RMS (Ann eff.)"],
+        "rows": [
+          ["1", "$29 / $35", "$399", "$499", "$500", "$833.33", "$0 ($64 Pro)", "$77.46"],
+          ["2", "$69 / $87", "$399", "$499", "$500", "$833.33", "$96", "$125.58"],
+          ["4", "$69 / $87", "$399", "$499", "$500", "$833.33", "$160", "$221.83"],
+          ["5", "$69 / $87", "$419", "$499", "$500", "$833.33", "$192", "$269.96"],
+          ["6", "$69 / $87", "$439", "$499", "$500", "$833.33", "$224", "$318.08"],
+          ["10", "$149 / $187", "$519", "$579", "$500", "$833.33", "$352", "$510.58"],
+          ["12", "Verify >11u", "$559", "$619", "$500", "$833.33", "$416", "$606.83"],
+          ["15", "Verify >11u", "$619", "$679", "$500", "$833.33", "$512", "$751.21"],
+          ["25", "Verify >11u", "$819", "$879", "$500", "$833.33", "$832", "$1,232.46"],
+          ["35", "Verify >11u", "$1,019", "$1,079", "$500", "$833.33", "$1,152", "$1,713.71"],
+          ["50", "Verify >11u", "$1,319", "$1,379", "$500", "$833.33", "$1,632", "$2,435.58"]
+        ]
+      },
+      "bullets": [
+        "At 4 seats (typical independent counter + yard owner + clerk + mechanic), EZRentOut Growth hits its exact included ceiling of $399/mo ($4,788/yr)—nearly 2.5× HireHop Pro ($160/mo) and 5.8× Booqable Grow annual ($69/mo).",
+        "At 10 seats, the spread widens dramatically: Booqable Scale annual is $149/mo (if within 11 seats), HireHop Pro is $352/mo, Quipli Core (1 loc) is $500/mo, Current RMS annual effective is $510.58/mo, and EZRentOut Growth reaches $519/mo.",
+        "At 50 seats on a single branch, unlimited-user pricing dominates: Quipli Core stays at $500/mo ($6,000/yr) and Quipli Plus stays at $833.33/mo ($10,000/yr), whereas EZRentOut Growth reaches $1,319/mo ($15,828/yr), HireHop Pro reaches $1,632/mo ($19,584/yr), and Current RMS reaches $2,435.58/mo ($29,227/yr)."
+      ]
+    },
+    {
+      "heading": "Exact Break-Even Math: Seat & Transaction Crossover Thresholds",
+      "paragraphs": [
+        "Headcount crossover points tell you when switching billing models stops being optional and starts paying for itself inside year one. Every equation below solves directly from the published 2026 rate cards without hidden discount guesses.",
+        "Check single-branch versus two-branch math separately. Adding a second branch on Quipli doubles its flat annual license ($6,000/yr to $12,000/yr), whereas EZRentOut Premium already covers 2 locations at $499/mo ($5,988/yr) for the first 6 seats."
+      ],
+      "table": {
+        "headers": ["Comparison Pair", "Exact Formula", "Crossover Point", "Cheaper Below", "Cheaper At / Above"],
+        "rows": [
+          ["EZRentOut Growth vs Quipli Core (1 loc)", "$399 + $20×(n−4) vs $500", "10 seats ($519 vs $500; tie near 9: $499 vs $500)", "EZRentOut Growth (1–9 seats)", "Quipli Core (saves $19/mo at 10u, $819/mo at 50u)"],
+          ["EZRentOut Premium vs Quipli Core (1 loc)", "$499 + $20×(n−6) vs $500", "7 seats ($519 vs $500; 6 seats = $499)", "EZRentOut Premium (1–6 seats)", "Quipli Core (saves $19/mo at 7u)"],
+          ["EZRentOut Premium vs Quipli Core (2 locs)", "$499 + $20×(n−6) vs $1,000", "32 seats ($1,019 vs $1,000; 31 seats = $999)", "EZRentOut Premium (1–31 seats)", "Quipli Core ×2 (saves $19/mo at 32u)"],
+          ["EZRentOut Growth vs Quipli Plus (1 loc)", "$399 + $20×(n−4) vs $833.33", "26 seats ($839 vs $833.33; 25 seats = $819)", "EZRentOut Growth (1–25 seats)", "Quipli Plus (saves $5.67/mo at 26u)"],
+          ["HireHop Pro vs Quipli Core (1 loc)", "$64 + $32×(n−1) vs $500", "15 seats ($512 vs $500; 14 seats = $480)", "HireHop Pro (1–14 seats)", "Quipli Core (saves $12/mo at 15u, $1,132/mo at 50u)"],
+          ["HireHop Pro vs EZRentOut Growth", "$64 + $32×(n−1) vs $399 + $20×(n−4)", "24 seats ($800 vs $799; 23 seats = $768 vs $779)", "HireHop Pro (1–23 seats)", "EZRentOut Growth (saves $1/mo at 24u, $313/mo at 50u)"],
+          ["Rentrax Starter vs Growth", "$29 + $0.80×(tx−30) vs $169", "206 tx ($169.80 vs $169; exact tie at 205 tx)", "Rentrax Starter (≤205 tx & ≤$10k rev)", "Rentrax Growth (206+ tx)"],
+          ["Rentrax Growth vs Advanced", "$169 + $0.50×(tx−250) vs $449", "811 tx ($449.50 vs $449; exact tie at 810 tx)", "Rentrax Growth (≤810 tx)", "Rentrax Advanced (811+ tx)"],
+          ["Rentrax Advanced vs Premium", "$449 + $0.30×(tx−1,000) vs $999", "2,834 tx ($999.20 vs $999; 2,833 tx = $998.90)", "Rentrax Advanced (≤2,833 tx)", "Rentrax Premium (2,834+ tx)"],
+          ["Rentrax Advanced vs Quipli Core (1 loc)", "$449 + $0.30×(tx−1,000) vs $500", "1,171 tx ($500.30 vs $500; exact tie at 1,170 tx)", "Rentrax Advanced (≤1,170 tx)", "Quipli Core (1,171+ tx)"]
+        ]
+      }
+    },
+    {
+      "heading": "Booqable Add-On Impact & Reservety Smart-Lock Scaling",
+      "paragraphs": [
+        "Small rental shops frequently budget around Booqable's $29 or $69 headline figure, then forget the website builder (+$19/mo) and Mobile POS (+$9/user/mo). Adding both for an entire 6-person Grow team doubles the annual-billed invoice from $69/mo to $142/mo—and lifts a monthly-billed 6-person team from $87/mo to $160/mo. If only two counter staff actually run Mobile POS, you avoid paying $9/user/mo for warehouse-only logins, cutting $36/mo off the 6-seat total.",
+        "Note that the table assumes Mobile POS is bought for every seat in the row to show the upper-bound total. Reservety follows a different add-on axis: instead of charging per POS clerk, it includes 3 smart-lock devices and charges $5/device/mo thereafter. Ten smart locks add $35/mo (Starter $94/mo, Pro $134/mo); 20 locks add $85/mo (Starter $144/mo, Pro $184/mo); 30 locks add $135/mo (Starter $194/mo, Pro $234/mo)."
+      ],
+      "table": {
+        "headers": ["Seats", "Booqable Base (Annual / Mo)", "+ Website ($19/mo) Annual", "+ Mobile POS (All Seats) Annual", "Base + Both Add-Ons (Annual)", "Base + Both Add-Ons (Monthly)"],
+        "rows": [
+          ["1 (Start)", "$29 / $35", "$48", "$38", "$57", "$63"],
+          ["2 (Grow)", "$69 / $87", "$88", "$87", "$106", "$124"],
+          ["4 (Grow)", "$69 / $87", "$88", "$105", "$124", "$142"],
+          ["5 (Grow)", "$69 / $87", "$88", "$114", "$133", "$151"],
+          ["6 (Grow)", "$69 / $87", "$88", "$123", "$142", "$160"],
+          ["10 (Scale)", "$149 / $187", "$168", "$239", "$258", "$296"],
+          ["11 (Scale)", "$149 / $187", "$168", "$248", "$267", "$305"]
+        ]
+      }
+    },
+    {
+      "heading": "Rentrax Transaction-Banded Total Cost Table (Unlimited Users)",
+      "paragraphs": [
+        "Because Rentrax includes unlimited users across all four tiers, the right plan depends purely on monthly transaction volume and Starter's $10,000/mo revenue ceiling. Notice how steep out-of-band overages can climb if an operator stays on the wrong tier during peak season: running 1,000 transactions on Starter would cost $805/mo instead of $449/mo on Advanced—an avoidable $356/mo penalty."
+      ],
+      "table": {
+        "headers": ["Monthly Transactions", "Starter ($29 + $0.80 >30)*", "Growth ($169 + $0.50 >250)", "Advanced ($449 + $0.30 >1k)", "Premium ($999 + $0.20 >3k)"],
+        "rows": [
+          ["30", "$29.00", "$169.00", "$449.00", "$999.00"],
+          ["100", "$85.00", "$169.00", "$449.00", "$999.00"],
+          ["205 (tie)", "$169.00", "$169.00", "$449.00", "$999.00"],
+          ["206", "$169.80", "$169.00", "$449.00", "$999.00"],
+          ["250", "$205.00", "$169.00", "$449.00", "$999.00"],
+          ["500", "$405.00", "$294.00", "$449.00", "$999.00"],
+          ["710 (vs EZRentOut)", "$573.00", "$399.00", "$449.00", "$999.00"],
+          ["810 (tie)", "$653.00", "$449.00", "$449.00", "$999.00"],
+          ["811", "$653.80", "$449.50", "$449.00", "$999.00"],
+          ["1,000", "$805.00", "$544.00", "$449.00", "$999.00"],
+          ["1,170 (vs Quipli)", "$941.00", "$629.00", "$500.00", "$999.00"],
+          ["2,000", "$1,605.00", "$1,044.00", "$749.00", "$999.00"],
+          ["2,833", "$2,271.40", "$1,460.50", "$998.90", "$999.00"],
+          ["2,834", "$2,272.20", "$1,461.00", "$999.20", "$999.00"],
+          ["3,000", "$2,405.00", "$1,544.00", "$1,049.00", "$999.00"]
+        ]
+      },
+      "bullets": [
+        "Note on Starter ceiling: even under 205 monthly transactions, Rentrax Starter caps monthly revenue at $10,000. Heavy-equipment yards renting just two skid steers can exceed $10,000/mo inside 20 contracts and must move to Growth ($169/mo) or higher.",
+        "For high-headcount, low-transaction heavy-iron yards (for example, 15 staff closing 200 monthly contracts above $10k/mo revenue), Rentrax Growth ($169/mo) beats Quipli Core ($500/mo) by $331/mo ($3,972/yr) if Rentrax matches your dispatch and billing workflows."
+      ]
+    },
+    {
+      "heading": "TWICE Commerce (EUR) & Quote-Only Enterprise ERP Benchmarks",
+      "paragraphs": [
+        "TWICE Commerce publishes a European rate card of EUR €199/location/mo plus 1.5% of gross rental volume. Rather than introducing an unverified USD exchange rate, the table below models total monthly software cost strictly in EUR so multi-market operators can evaluate percentage-fee drag directly. At EUR €20,000/mo per location, the 1.5% fee alone (€300) exceeds the €199 base subscription."
+      ],
+      "table": {
+        "headers": ["Monthly Online / Tracked Volume (EUR)", "Base License (EUR / loc / mo)", "1.5% Variable Fee (EUR)", "Total Monthly Cost (EUR / loc)", "Effective % of Volume"],
+        "rows": [
+          ["EUR €0", "€199.00", "€0.00", "€199.00", "N/A"],
+          ["EUR €5,000", "€199.00", "€75.00", "€274.00", "5.48%"],
+          ["EUR €10,000", "€199.00", "€150.00", "€349.00", "3.49%"],
+          ["EUR €20,000", "€199.00", "€300.00", "€499.00", "2.50%"],
+          ["EUR €50,000", "€199.00", "€750.00", "€949.00", "1.90%"],
+          ["EUR €100,000", "€199.00", "€1,500.00", "€1,699.00", "1.70%"]
+        ]
+      },
+      "bullets": [
+        "Point of Rental, Texada Software, Wynne Systems, and InTempo Software all sit in GearGrouse's quote-only tier with no public USD rate table. Request itemized quotes separating per-branch license fees, concurrent versus named users, accounting connectors, implementation hours, data migration, and annual renewal caps.",
+        "Always check hidden companion spend before comparing an ERP quote against a lean SaaS subscription: standalone QR/asset tracking (such as Snipe-IT Hosted from $33.33/mo annual or $39.99/mo monthly), maintenance CMMS tools, waivers, and delivery routing can shift total stack cost quickly.",
+        "Remember statutory boundaries: rental software tracks dates, invoices, serial numbers, and service reminders, but it never certifies equipment safety, OSHA/LOLER/PUWER inspections, DOT/fleet compliance, insurance underwriting, or legally binding damage-waiver language."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At how many seats does Quipli Core beat EZRentOut Growth for a single yard?",
+      "a": "At 10 seats. EZRentOut Growth bills $399/mo annually for 4 included users plus $20/mo per extra user. At 9 seats it is $499/mo ($5,988/yr), $1 cheaper than Quipli Core's $500/mo effective ($6,000/yr/location). At 10 seats, EZRentOut Growth hits $519/mo ($6,228/yr), making Quipli Core cheaper by $19/mo ($228/yr)—and the gap grows by $20/mo per additional login."
+    },
+    {
+      "q": "What if I run 2 rental branches? Is EZRentOut Premium or Quipli Core cheaper?",
+      "a": "EZRentOut Premium includes 2 locations and 6 seats at $499/mo ($5,988/yr), whereas 2 locations on Quipli Core total $12,000/yr ($1,000/mo effective). With +$20/mo per extra seat above 6, EZRentOut Premium stays cheaper up to 31 total seats ($999/mo). At 32 total seats, EZRentOut Premium hits $1,019/mo and crosses above 2-location Quipli Core."
+    },
+    {
+      "q": "How do Booqable's extra-user limits and add-ons change total cost?",
+      "a": "Booqable's base rate card is $29/mo annual ($35 monthly) on Start, $69/$87 on Grow (5 extra users listed), and $149/$187 on Scale (10 extra users listed), all with unlimited items and 0% commission. Adding Website (+$19/mo) and Mobile POS (+$9/user/mo) for every seat raises a 6-seat Grow annual plan from $69/mo to $142/mo, and an 11-seat Scale annual plan from $149/mo to $267/mo. Limit Mobile POS licenses to counter clerks who actually check out walk-in orders to trim cost."
+    },
+    {
+      "q": "Is HireHop really cheaper than EZRentOut and Quipli across every team size?",
+      "a": "No. HireHop starts lower—Free for 1 user, or roughly $64 first user plus $32/extra user/mo on Pro ($352/mo at 10 users)—but its $32 extra-seat fee climbs faster than EZRentOut's $20 fee and Quipli's flat unlimited-user plan. HireHop crosses above Quipli Core (1 location) at 15 seats ($512 vs $500) and crosses above EZRentOut Growth at 24 seats ($800 vs $799). Remember HireHop bills in GBP (£46 / £23 + VAT), so exchange rates and VAT can move the real USD invoice."
+    },
+    {
+      "q": "When does Rentrax Starter become more expensive than Growth?",
+      "a": "At 206 monthly transactions—or immediately when monthly revenue passes Starter's $10,000/mo cap. Starter costs $29/mo with 30 transactions included plus $0.80 per extra transaction. Growth costs $169/mo with 250 transactions included. At 205 transactions, both cost exactly $169/mo; at 206 transactions, Starter hits $169.80."
+    },
+    {
+      "q": "Why doesn't GearGrouse list a USD price for Point of Rental, Texada, Wynne, or InTempo?",
+      "a": "None of those four vendors publish a public USD rate card on their pricing pages. Every entry in GearGrouse is either modeled from a verified public rate sheet or tagged quote-only rather than filled with guessed figures. When gathering quotes, ask each vendor for multi-year annual cap terms, per-branch fees, and implementation charges."
+    },
+    {
+      "q": "What does Reservety charge for unattended smart-lock pickups?",
+      "a": "Reservety Starter ($59/mo) and Pro ($99/mo) include 3 smart-lock devices and then bill $5 per extra device per month. Ten smart locks add $35/mo to the base tier; 20 smart locks add $85/mo. Confirm any team-seat rules or custom-site scope before signing."
+    },
+    {
+      "q": "Can rental software replace safety inspections or damage-waiver legal review?",
+      "a": "No. Software can store maintenance dates, checklists, and signed waiver PDFs, but it does not certify equipment safety, OSHA/LOLER/PUWER inspections, DOT/fleet compliance, insurance underwriting, commercial rental liability terms, or PCI-DSS compliance. Have qualified inspectors, insurers, and legal counsel review those obligations separately."
+    }
+  ],
+  "sources": [
+    { "label": "Booqable Pricing", "url": "https://booqable.com/pricing/" },
+    { "label": "EZRentOut Pricing", "url": "https://www.ezrentout.com/pricing/" },
+    { "label": "Quipli Pricing", "url": "https://www.quipli.com/pricing/" },
+    { "label": "Rentrax Pricing", "url": "https://www.rentrax.com/pricing/" },
+    { "label": "Reservety Pricing", "url": "https://www.reservety.com/pricing/" },
+    { "label": "HireHop Pricing", "url": "https://www.hirehop.com/pricing/" },
+    { "label": "Current RMS Pricing", "url": "https://www.current-rms.com/pricing/" },
+    { "label": "Snipe-IT Hosted Pricing", "url": "https://snipeitapp.com/pricing" }
+  ]
+}

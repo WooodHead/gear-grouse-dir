@@ -1,0 +1,2277 @@
+{
+  "verifiedDate": "2026-12-25",
+  "items": [
+    {
+      "slug": "booqable",
+      "name": "Booqable",
+      "cat": "rental-erp",
+      "model": "commercial",
+      "desc": "Booqable: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://booqable.com",
+      "pricingUrl": "https://booqable.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Start",
+        "annualMonthly": 29,
+        "monthlyRate": 35,
+        "note": "Start $29/mo annual ($35 mo); Grow $69/$87 (5 extra users); Scale $149/$187 (10 extra users). Website +$19/mo, Mobile POS +$9/user/mo. Unlimited inventory & orders, 0% commission.",
+        "sourceUrl": "https://booqable.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "ezrentout",
+      "name": "EZRentOut",
+      "cat": "rental-erp",
+      "model": "commercial",
+      "desc": "EZRentOut: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.ezrentout.com",
+      "pricingUrl": "https://www.ezrentout.com/pricing/",
+      "rate": {
+        "unit": "tier_plus_user",
+        "planName": "Growth (4u incl.)",
+        "annualMonthly": 399,
+        "monthlyRate": 399,
+        "includedUsers": 4,
+        "extraUserAnnual": 20,
+        "extraUserMonthly": 20,
+        "note": "Growth $399/mo billed annually (4 users incl., +$20/user/mo, 1 loc); Premium $499/mo annual (6 users incl., +$20/user/mo, 2 loc); Enterprise custom. Unlimited inventory & orders.",
+        "sourceUrl": "https://www.ezrentout.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "rentman",
+      "name": "Rentman",
+      "cat": "event-av",
+      "model": "commercial",
+      "desc": "Rentman: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://rentman.io",
+      "pricingUrl": "https://rentman.io/pricing",
+      "rate": {
+        "unit": "tier_plus_user",
+        "planName": "Platform + Inv Std",
+        "annualMonthly": 35.88,
+        "monthlyRate": 39,
+        "includedUsers": 0,
+        "extraUserAnnual": 17.48,
+        "extraUserMonthly": 19,
+        "note": "Modular: Platform $39/mo + Inventory Std $19/power user/mo (Pro $25), Crew $14/$24/$30, Organize $14, QR tracking $9/user, Quoting $9/user. 8% yearly discount.",
+        "sourceUrl": "https://rentman.io/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "current-rms",
+      "name": "Current RMS",
+      "cat": "rental-erp",
+      "model": "commercial",
+      "desc": "Current RMS: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.current-rms.com",
+      "pricingUrl": "https://www.current-rms.com/pricing/",
+      "rate": {
+        "unit": "tier_plus_user",
+        "planName": "All-in-One",
+        "annualMonthly": 77.46,
+        "monthlyRate": 84.5,
+        "includedUsers": 1,
+        "extraUserAnnual": 48.13,
+        "extraUserMonthly": 52.5,
+        "note": "First user $84.50/mo ($929.50/yr = $77.46/mo eff., 1 month free annual); additional users $52.50/mo ($48.13/mo eff. annual).",
+        "sourceUrl": "https://www.current-rms.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "hirehop",
+      "name": "HireHop",
+      "cat": "rental-erp",
+      "model": "freemium",
+      "desc": "HireHop: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.hirehop.com",
+      "pricingUrl": "https://www.hirehop.com/pricing/",
+      "rate": {
+        "unit": "tier_plus_user",
+        "planName": "Professional",
+        "annualMonthly": 64,
+        "monthlyRate": 64,
+        "includedUsers": 1,
+        "extraUserAnnual": 32,
+        "extraUserMonthly": 32,
+        "freeTier": true,
+        "note": "Free 1-user Starter tier. Pro approx USD ($64 first user + $32/extra user/mo; billed GBP \u00a346 / \u00a323 + VAT). 10 users = $352/mo.",
+        "sourceUrl": "https://www.hirehop.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "quipli",
+      "name": "Quipli",
+      "cat": "rental-erp",
+      "model": "commercial",
+      "desc": "Quipli: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.quipli.com",
+      "pricingUrl": "https://www.quipli.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Core ($6k/yr)",
+        "annualMonthly": 500,
+        "monthlyRate": 500,
+        "note": "Core $6,000/yr/location ($500/mo eff.); Plus $10,000/yr/location ($833.33/mo eff.). Unlimited users, onboarding & 7-day US support included.",
+        "sourceUrl": "https://www.quipli.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "reservety",
+      "name": "Reservety",
+      "cat": "rental-erp",
+      "model": "commercial",
+      "desc": "Reservety: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.reservety.com",
+      "pricingUrl": "https://www.reservety.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 59,
+        "monthlyRate": 59,
+        "note": "Starter $59/mo, Pro $99/mo (unlimited items, 0% commission, custom site setup included, smart lock 3 devices incl. then $5/dev/mo).",
+        "sourceUrl": "https://www.reservety.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "rentrax",
+      "name": "Rentrax",
+      "cat": "rental-erp",
+      "model": "commercial",
+      "desc": "Rentrax: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.rentrax.com",
+      "pricingUrl": "https://www.rentrax.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 29,
+        "monthlyRate": 29,
+        "note": "Unlimited users. Starter $29/mo (up to $10k/mo rev, 30 tx incl., $0.80 extra); Growth $169 (250 tx, $0.50); Advanced $449 (1k tx, $0.30); Premium $999 (3k tx, $0.20).",
+        "sourceUrl": "https://www.rentrax.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "snipeit-hosted",
+      "name": "Snipe-IT Hosted",
+      "cat": "asset-barcode",
+      "model": "commercial",
+      "desc": "Snipe-IT Hosted: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://snipeitapp.com",
+      "pricingUrl": "https://snipeitapp.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic Hosted",
+        "annualMonthly": 33.33,
+        "monthlyRate": 39.99,
+        "note": "Hosted Snipe-IT: $39.99/mo ($399.99/yr = $33.33/mo eff.), $99.99/mo ($999.99/yr), $249.99/mo ($2,499.99/yr). Self-hosted AGPL-3.0 is $0.",
+        "sourceUrl": "https://snipeitapp.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "sortly-gg",
+      "name": "Sortly",
+      "cat": "asset-barcode",
+      "model": "freemium",
+      "desc": "Sortly: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.sortly.com",
+      "pricingUrl": "https://www.sortly.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Advanced",
+        "annualMonthly": 24,
+        "monthlyRate": 49,
+        "freeTier": true,
+        "note": "Free 100 items; Advanced $24/mo annual ($49 mo); Ultra $74/mo ($149 mo).",
+        "sourceUrl": "https://www.sortly.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "shelf-cloud",
+      "name": "Shelf Cloud",
+      "cat": "asset-barcode",
+      "model": "freemium",
+      "desc": "Shelf Cloud: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.shelf.nu",
+      "pricingUrl": "https://www.shelf.nu/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Team ($190/yr)",
+        "annualMonthly": 15.83,
+        "monthlyRate": 15.83,
+        "freeTier": true,
+        "note": "Free 1 user unlimited assets; Team $15.83/mo ($190/yr); Scale $30.83/mo ($370/yr).",
+        "sourceUrl": "https://www.shelf.nu/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "smartwaiver",
+      "name": "Smartwaiver",
+      "cat": "waivers-pos",
+      "model": "commercial",
+      "desc": "Smartwaiver: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.smartwaiver.com",
+      "pricingUrl": "https://www.smartwaiver.com/pricing/",
+      "rate": {
+        "unit": "item_tier",
+        "planName": "Basic / Starter / Biz",
+        "annualMonthly": 17.5,
+        "monthlyRate": 22,
+        "tiers": [
+          {
+            "maxItems": 200,
+            "annualMonthly": 17.5,
+            "monthlyRate": 22
+          },
+          {
+            "maxItems": 1000,
+            "annualMonthly": 47.92,
+            "monthlyRate": 60
+          },
+          {
+            "maxItems": 100000,
+            "annualMonthly": 131.67,
+            "monthlyRate": 160
+          }
+        ],
+        "note": "Basic $210/yr ($22/mo, 100 waivers), Starter $575/yr ($60/mo, 300 waivers), Business $1,580/yr ($160/mo, 1,000 waivers). Modeled by fleet tier proxy.",
+        "sourceUrl": "https://www.smartwaiver.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "acuity-gg",
+      "name": "Acuity Scheduling",
+      "cat": "event-av",
+      "model": "commercial",
+      "desc": "Acuity Scheduling: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://acuityscheduling.com",
+      "pricingUrl": "https://acuityscheduling.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 16,
+        "monthlyRate": 20,
+        "note": "Starter $16/$20 mo, Standard $27/$34 mo, Premium $55/$69 mo (annual/monthly).",
+        "sourceUrl": "https://acuityscheduling.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "airtable-gg",
+      "name": "Airtable",
+      "cat": "waivers-pos",
+      "model": "freemium",
+      "desc": "Airtable: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.airtable.com",
+      "pricingUrl": "https://www.airtable.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Team",
+        "annualMonthly": 20,
+        "monthlyRate": 20,
+        "freeTier": true,
+        "note": "Team $20/user/mo annual; Business $45/user/mo annual for kit manifests.",
+        "sourceUrl": "https://www.airtable.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "authnet-gg",
+      "name": "Authorize.net",
+      "cat": "waivers-pos",
+      "model": "commercial",
+      "desc": "Authorize.net: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.authorize.net",
+      "pricingUrl": "https://www.authorize.net/sign-up/pricing.html",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "All-in-One Gateway",
+        "annualMonthly": 25,
+        "monthlyRate": 25,
+        "note": "$25/mo gateway + 2.9% + $0.30 card transaction (or $0.10 gateway-only).",
+        "sourceUrl": "https://www.authorize.net/sign-up/pricing.html",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "brevo-gg",
+      "name": "Brevo",
+      "cat": "waivers-pos",
+      "model": "freemium",
+      "desc": "Brevo: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.brevo.com",
+      "pricingUrl": "https://www.brevo.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 8.08,
+        "monthlyRate": 9,
+        "freeTier": true,
+        "note": "Starter $9/mo or $97/yr ($8.08/mo eff.); Standard $18/mo or $194/yr.",
+        "sourceUrl": "https://www.brevo.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "cal-com-gg",
+      "name": "Cal.com",
+      "cat": "event-av",
+      "model": "freemium",
+      "desc": "Cal.com: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://cal.com",
+      "pricingUrl": "https://cal.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Teams",
+        "annualMonthly": 12,
+        "monthlyRate": 12,
+        "freeTier": true,
+        "note": "Free individuals; Teams $12/user/mo; Organizations $28/user/mo.",
+        "sourceUrl": "https://cal.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "calendly-gg",
+      "name": "Calendly",
+      "cat": "event-av",
+      "model": "freemium",
+      "desc": "Calendly: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://calendly.com",
+      "pricingUrl": "https://calendly.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Standard",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "freeTier": true,
+        "note": "Free tier; Standard $10/seat/mo; Teams $16/seat/mo.",
+        "sourceUrl": "https://calendly.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "checkfront-gg",
+      "name": "Checkfront",
+      "cat": "event-av",
+      "model": "commercial",
+      "desc": "Checkfront: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.checkfront.com",
+      "pricingUrl": "https://www.checkfront.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter (+3% online)",
+        "annualMonthly": 99,
+        "monthlyRate": 99,
+        "note": "$99/mo base + 3% online booking fee (offline sales free); alternative $225/mo tier listed.",
+        "sourceUrl": "https://www.checkfront.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "crisp-gg",
+      "name": "Crisp",
+      "cat": "waivers-pos",
+      "model": "freemium",
+      "desc": "Crisp: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://crisp.chat",
+      "pricingUrl": "https://crisp.chat/en/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Mini (Workspace)",
+        "annualMonthly": 45,
+        "monthlyRate": 45,
+        "freeTier": true,
+        "note": "Flat workspace pricing: Mini $45/mo and Essentials $95/mo.",
+        "sourceUrl": "https://crisp.chat/en/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "deputy-gg",
+      "name": "Deputy",
+      "cat": "waivers-pos",
+      "model": "commercial",
+      "desc": "Deputy: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.deputy.com",
+      "pricingUrl": "https://www.deputy.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Core",
+        "annualMonthly": 5,
+        "monthlyRate": 5,
+        "note": "Core $5/user/mo, Ops $6.50, Pro $9 for warehouse and crew shift rosters.",
+        "sourceUrl": "https://www.deputy.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "dialpad-gg",
+      "name": "Dialpad",
+      "cat": "waivers-pos",
+      "model": "commercial",
+      "desc": "Dialpad: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.dialpad.com",
+      "pricingUrl": "https://www.dialpad.com/pricing/",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Essentials",
+        "annualMonthly": 39,
+        "monthlyRate": 39,
+        "note": "Voice Essentials $39/user/mo; Advanced $59; Contact Center $89.",
+        "sourceUrl": "https://www.dialpad.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "docusign-gg",
+      "name": "Docusign",
+      "cat": "waivers-pos",
+      "model": "commercial",
+      "desc": "Docusign: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.docusign.com",
+      "pricingUrl": "https://www.docusign.com/products-and-pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Personal",
+        "annualMonthly": 11,
+        "monthlyRate": 11,
+        "note": "Personal $11/mo ($132/yr); Standard $30/user/mo annual; Business Pro $45/user/mo annual.",
+        "sourceUrl": "https://www.docusign.com/products-and-pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "fiix-gg",
+      "name": "Fiix CMMS",
+      "cat": "asset-barcode",
+      "model": "freemium",
+      "desc": "Fiix CMMS: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://fiixsoftware.com",
+      "pricingUrl": "https://fiixsoftware.com/pricing/",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Basic",
+        "annualMonthly": 45,
+        "monthlyRate": 45,
+        "freeTier": true,
+        "note": "Free tier (limited users); Basic $45/user/mo; Professional $75/user/mo.",
+        "sourceUrl": "https://fiixsoftware.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "framer-gg",
+      "name": "Framer",
+      "cat": "waivers-pos",
+      "model": "freemium",
+      "desc": "Framer: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.framer.com",
+      "pricingUrl": "https://www.framer.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "freeTier": true,
+        "note": "Free subdomain; Basic $10/mo yearly; Pro $30/mo yearly.",
+        "sourceUrl": "https://www.framer.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "helpscout-gg",
+      "name": "Help Scout",
+      "cat": "waivers-pos",
+      "model": "commercial",
+      "desc": "Help Scout: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.helpscout.com",
+      "pricingUrl": "https://www.helpscout.com/pricing/",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Standard",
+        "annualMonthly": 25,
+        "monthlyRate": 30,
+        "note": "Standard $25/user/mo annual ($30 monthly); Plus $45 ($54 monthly).",
+        "sourceUrl": "https://www.helpscout.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "homebase-gg",
+      "name": "Homebase",
+      "cat": "waivers-pos",
+      "model": "freemium",
+      "desc": "Homebase: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.joinhomebase.com",
+      "pricingUrl": "https://www.joinhomebase.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essentials",
+        "annualMonthly": 30,
+        "monthlyRate": 30,
+        "freeTier": true,
+        "note": "Free 1 loc (<=10 staff); Essentials $30/loc/mo; All-in-One $120/loc/mo.",
+        "sourceUrl": "https://www.joinhomebase.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "inflow-gg",
+      "name": "inFlow Inventory",
+      "cat": "asset-barcode",
+      "model": "commercial",
+      "desc": "inFlow Inventory: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.inflowinventory.com",
+      "pricingUrl": "https://www.inflowinventory.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Extra Member",
+        "annualMonthly": 29,
+        "monthlyRate": 29,
+        "note": "Add-on seats: 1-5 extra $29/ea/mo, 6-15 extra $24/ea/mo, 16-30 extra $19/ea/mo (USD).",
+        "sourceUrl": "https://www.inflowinventory.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "linear-gg",
+      "name": "Linear",
+      "cat": "waivers-pos",
+      "model": "freemium",
+      "desc": "Linear: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://linear.app",
+      "pricingUrl": "https://linear.app/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Basic",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "freeTier": true,
+        "note": "Free (2 teams, 250 issues); Basic $10/user/mo annual for shop tickets.",
+        "sourceUrl": "https://linear.app/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "mailchimp-gg",
+      "name": "Mailchimp",
+      "cat": "waivers-pos",
+      "model": "freemium",
+      "desc": "Mailchimp: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://mailchimp.com",
+      "pricingUrl": "https://mailchimp.com/pricing/marketing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essentials",
+        "annualMonthly": 13,
+        "monthlyRate": 13,
+        "freeTier": true,
+        "note": "Free 250 contacts; Essentials $13/mo; Standard $20/mo; Premium $350/mo.",
+        "sourceUrl": "https://mailchimp.com/pricing/marketing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "maintainx-gg",
+      "name": "MaintainX",
+      "cat": "asset-barcode",
+      "model": "freemium",
+      "desc": "MaintainX: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.getmaintainx.com",
+      "pricingUrl": "https://www.getmaintainx.com/pricing/",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Basic",
+        "annualMonthly": 20,
+        "monthlyRate": 25,
+        "freeTier": true,
+        "note": "Free tier; Basic $20/user/mo annual ($25 mo); Pro $65/user/mo annual ($75 mo).",
+        "sourceUrl": "https://www.getmaintainx.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "nextiva-gg",
+      "name": "Nextiva",
+      "cat": "waivers-pos",
+      "model": "commercial",
+      "desc": "Nextiva: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.nextiva.com",
+      "pricingUrl": "https://www.nextiva.com/nextiva-pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Go",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "note": "Go $10/user/mo, Business $25/user/mo, CX $75/user/mo for rental desk lines.",
+        "sourceUrl": "https://www.nextiva.com/nextiva-pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "notion-gg",
+      "name": "Notion",
+      "cat": "waivers-pos",
+      "model": "freemium",
+      "desc": "Notion: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.notion.so",
+      "pricingUrl": "https://www.notion.so/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Plus",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "freeTier": true,
+        "note": "Free personal; Plus $10/seat/mo; Business $20/seat/mo for gear prep SOPs.",
+        "sourceUrl": "https://www.notion.so/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "optimoroute-gg",
+      "name": "OptimoRoute",
+      "cat": "asset-barcode",
+      "model": "commercial",
+      "desc": "OptimoRoute: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://optimoroute.com",
+      "pricingUrl": "https://optimoroute.com/pricing/",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Lite (per driver)",
+        "annualMonthly": 35.1,
+        "monthlyRate": 49,
+        "note": "Lite $35.10/driver/mo annual; Pro $44.10/driver/mo annual (example 5 drivers x $49 = $245/mo).",
+        "sourceUrl": "https://optimoroute.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "pandadoc-gg",
+      "name": "PandaDoc",
+      "cat": "waivers-pos",
+      "model": "freemium",
+      "desc": "PandaDoc: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.pandadoc.com",
+      "pricingUrl": "https://www.pandadoc.com/pricing/",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Starter",
+        "annualMonthly": 19,
+        "monthlyRate": 35,
+        "freeTier": true,
+        "note": "Free 5 docs/mo; Starter $19/seat/mo annual ($35 mo); Business $49 ($65 mo).",
+        "sourceUrl": "https://www.pandadoc.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "quo-gg",
+      "name": "Quo (OpenPhone)",
+      "cat": "waivers-pos",
+      "model": "commercial",
+      "desc": "Quo (OpenPhone): Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.quo.com",
+      "pricingUrl": "https://www.quo.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Starter",
+        "annualMonthly": 15,
+        "monthlyRate": 19,
+        "note": "Quo (OpenPhone): Starter $15/user/mo annual ($19 mo), Business $23 ($33 mo).",
+        "sourceUrl": "https://www.quo.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "rezdy-gg",
+      "name": "Rezdy",
+      "cat": "event-av",
+      "model": "commercial",
+      "desc": "Rezdy: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://rezdy.com",
+      "pricingUrl": "https://rezdy.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Foundation (+3%)",
+        "annualMonthly": 49,
+        "monthlyRate": 49,
+        "note": "Foundation $49/mo, Accelerate $99/mo, Expansion $249/mo + 3% per online booking.",
+        "sourceUrl": "https://rezdy.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "routific-gg",
+      "name": "Routific",
+      "cat": "asset-barcode",
+      "model": "freemium",
+      "desc": "Routific: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.routific.com",
+      "pricingUrl": "https://www.routific.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Flat <=1k Orders",
+        "annualMonthly": 150,
+        "monthlyRate": 150,
+        "freeTier": true,
+        "note": "Free up to 100 orders/mo; Flat $150/mo up to 1,000 orders with no per-driver fees.",
+        "sourceUrl": "https://www.routific.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "savvycal-gg",
+      "name": "SavvyCal",
+      "cat": "event-av",
+      "model": "commercial",
+      "desc": "SavvyCal: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://savvycal.com",
+      "pricingUrl": "https://savvycal.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Basic",
+        "annualMonthly": 10,
+        "monthlyRate": 12,
+        "note": "Basic $10/user/mo annual ($12 monthly) for consultation & gear-fitting booking.",
+        "sourceUrl": "https://savvycal.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "setmore-gg",
+      "name": "Setmore",
+      "cat": "event-av",
+      "model": "freemium",
+      "desc": "Setmore: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.setmore.com",
+      "pricingUrl": "https://www.setmore.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Pro",
+        "annualMonthly": 5,
+        "monthlyRate": 12,
+        "freeTier": true,
+        "note": "Free up to 4 users; Pro $5/user/mo billed annually ($12 monthly).",
+        "sourceUrl": "https://www.setmore.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "simpletexting-gg",
+      "name": "SimpleTexting",
+      "cat": "waivers-pos",
+      "model": "commercial",
+      "desc": "SimpleTexting: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://simpletexting.com",
+      "pricingUrl": "https://simpletexting.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "500 Credits Annual",
+        "annualMonthly": 33.2,
+        "monthlyRate": 33.2,
+        "note": "From $33.20/mo billed yearly ($398.40/yr) for 6,000 annual SMS credits.",
+        "sourceUrl": "https://simpletexting.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "slack-gg",
+      "name": "Slack",
+      "cat": "waivers-pos",
+      "model": "freemium",
+      "desc": "Slack: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://slack.com",
+      "pricingUrl": "https://slack.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Pro",
+        "annualMonthly": 7.25,
+        "monthlyRate": 8.75,
+        "freeTier": true,
+        "note": "Free 90-day history; Pro $7.25/user/mo annual ($8.75 mo); Business+ $15.",
+        "sourceUrl": "https://slack.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "slicktext-gg",
+      "name": "SlickText",
+      "cat": "waivers-pos",
+      "model": "commercial",
+      "desc": "SlickText: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.slicktext.com",
+      "pricingUrl": "https://www.slicktext.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "500 SMS",
+        "annualMonthly": 29,
+        "monthlyRate": 29,
+        "note": "$29/mo (500 SMS), $49 (1k), $79 (2k), $129 (3.5k), $169 (5k) for pickup/return alerts.",
+        "sourceUrl": "https://www.slicktext.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "square-pos-gg",
+      "name": "Square POS",
+      "cat": "waivers-pos",
+      "model": "freemium",
+      "desc": "Square POS: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://squareup.com",
+      "pricingUrl": "https://squareup.com/us/en/point-of-sale",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Plus",
+        "annualMonthly": 49,
+        "monthlyRate": 49,
+        "freeTier": true,
+        "note": "Free $0/loc/mo; Plus $49/loc/mo; Premium $149/loc/mo for counter POS & deposits.",
+        "sourceUrl": "https://squareup.com/us/en/point-of-sale",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "upkeep-gg",
+      "name": "UpKeep",
+      "cat": "asset-barcode",
+      "model": "commercial",
+      "desc": "UpKeep: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://upkeep.com",
+      "pricingUrl": "https://upkeep.com/pricing/",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Essential",
+        "annualMonthly": 24,
+        "monthlyRate": 24,
+        "note": "Essential $24/user/mo (250 credits), Premium $55/user/mo (500 credits) for preventive gear maintenance.",
+        "sourceUrl": "https://upkeep.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "waiverforever",
+      "name": "WaiverForever",
+      "cat": "waivers-pos",
+      "model": "commercial",
+      "desc": "WaiverForever: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.waiverforever.com",
+      "pricingUrl": "https://www.waiverforever.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard",
+        "annualMonthly": 39,
+        "monthlyRate": 39,
+        "note": "Essential $19/mo, Standard $39/mo, Scale $129/mo; first 50 submissions included then $5 per 50.",
+        "sourceUrl": "https://www.waiverforever.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "webflow-gg",
+      "name": "Webflow",
+      "cat": "waivers-pos",
+      "model": "freemium",
+      "desc": "Webflow: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://webflow.com",
+      "pricingUrl": "https://webflow.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 15,
+        "monthlyRate": 15,
+        "freeTier": true,
+        "note": "Basic $15/mo yearly; CMS $25/mo yearly for rental catalog websites.",
+        "sourceUrl": "https://webflow.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "wheniwork-gg",
+      "name": "When I Work",
+      "cat": "waivers-pos",
+      "model": "commercial",
+      "desc": "When I Work: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://wheniwork.com",
+      "pricingUrl": "https://wheniwork.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Essentials",
+        "annualMonthly": 2.5,
+        "monthlyRate": 2.5,
+        "note": "Essentials $2.50/user/mo, Pro $5, Premium $8 for event & yard crew rosters.",
+        "sourceUrl": "https://wheniwork.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "xero-gg",
+      "name": "Xero",
+      "cat": "waivers-pos",
+      "model": "commercial",
+      "desc": "Xero: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.xero.com",
+      "pricingUrl": "https://www.xero.com/us/pricing-plans/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Early (US list)",
+        "annualMonthly": 27,
+        "monthlyRate": 27,
+        "note": "Standard US list after intro promo: Early $27/mo, Growing $59/mo, Established $97/mo.",
+        "sourceUrl": "https://www.xero.com/us/pricing-plans/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "zapier-gg",
+      "name": "Zapier",
+      "cat": "waivers-pos",
+      "model": "freemium",
+      "desc": "Zapier: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://zapier.com",
+      "pricingUrl": "https://zapier.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Professional",
+        "annualMonthly": 19.99,
+        "monthlyRate": 19.99,
+        "freeTier": true,
+        "note": "Free 100 tasks/mo; Professional from $19.99/mo annual; Team from $69/mo.",
+        "sourceUrl": "https://zapier.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "zendesk-gg",
+      "name": "Zendesk",
+      "cat": "waivers-pos",
+      "model": "commercial",
+      "desc": "Zendesk: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.zendesk.com",
+      "pricingUrl": "https://www.zendesk.com/pricing/",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Support Team",
+        "annualMonthly": 19,
+        "monthlyRate": 19,
+        "note": "Support Team $19/agent/mo annual; Suite Team $55; Suite Pro $115.",
+        "sourceUrl": "https://www.zendesk.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "bokun-gg",
+      "name": "Bokun",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "Bokun: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.bokun.io",
+      "pricingUrl": "https://www.bokun.io",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "bookeo-gg",
+      "name": "Bookeo",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "Bookeo: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.bookeo.com",
+      "pricingUrl": "https://www.bookeo.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "boothbook",
+      "name": "BoothBook",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "BoothBook: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.boothbook.com",
+      "pricingUrl": "https://www.boothbook.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "clue-insights",
+      "name": "Clue Insights",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Clue Insights: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.getclue.com",
+      "pricingUrl": "https://www.getclue.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "socialtables",
+      "name": "Cvent Event Diagramming",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "Cvent Event Diagramming: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.cvent.com",
+      "pricingUrl": "https://www.cvent.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "equipmentshare",
+      "name": "EquipmentShare T3",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "EquipmentShare T3: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.equipmentshare.com",
+      "pricingUrl": "https://www.equipmentshare.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "ers-rental",
+      "name": "Event Rental Systems",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "Event Rental Systems: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.eventrentalsystems.com",
+      "pricingUrl": "https://www.eventrentalsystems.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "event-pro",
+      "name": "EventPro",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "EventPro: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.eventpro.net",
+      "pricingUrl": "https://www.eventpro.net",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "fareharbor-gg",
+      "name": "FareHarbor",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "FareHarbor: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://fareharbor.com",
+      "pricingUrl": "https://fareharbor.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "fleetio-gg",
+      "name": "Fleetio",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Fleetio: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.fleetio.com",
+      "pricingUrl": "https://www.fleetio.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "airgain-rent",
+      "name": "FleetSharp",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "FleetSharp: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.fleetsharp.com",
+      "pricingUrl": "https://www.fleetsharp.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "flex-rental",
+      "name": "Flex Rental Solutions",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "Flex Rental Solutions: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.flexrentalsolutions.com",
+      "pricingUrl": "https://www.flexrentalsolutions.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "gearbox",
+      "name": "Gearbox",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Gearbox: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.gearbox.com.au",
+      "pricingUrl": "https://www.gearbox.com.au",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "hapn",
+      "name": "Hapn GPS",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Hapn GPS: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.gethapn.com",
+      "pricingUrl": "https://www.gethapn.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "hcss",
+      "name": "HCSS Equipment360",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "HCSS Equipment360: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.hcss.com",
+      "pricingUrl": "https://www.hcss.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "event-rentals",
+      "name": "InflatableOffice",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "InflatableOffice: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.inflatableoffice.com",
+      "pricingUrl": "https://www.inflatableoffice.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "insphire",
+      "name": "inspHire",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "inspHire: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.insphire.com",
+      "pricingUrl": "https://www.insphire.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "intellievent",
+      "name": "IntelliEvent",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "IntelliEvent: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.intellievent.com",
+      "pricingUrl": "https://www.intellievent.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "intempo",
+      "name": "InTempo Software",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "InTempo Software: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.intemposoftware.com",
+      "pricingUrl": "https://www.intemposoftware.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "kerridge",
+      "name": "Kerridge Commercial",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Kerridge Commercial: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.kerridgecs.com",
+      "pricingUrl": "https://www.kerridgecs.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "lasso-av",
+      "name": "Lasso",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "Lasso: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.lasso.io",
+      "pricingUrl": "https://www.lasso.io",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "peek-pro",
+      "name": "Peek Pro",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "Peek Pro: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.peekpro.com",
+      "pricingUrl": "https://www.peekpro.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "planningpod",
+      "name": "Planning Pod",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "Planning Pod: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.planningpod.com",
+      "pricingUrl": "https://www.planningpod.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "point-of-rental",
+      "name": "Point of Rental",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Point of Rental: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.pointofrental.com",
+      "pricingUrl": "https://www.pointofrental.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "prism-fm",
+      "name": "Prism.fm",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "Prism.fm: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.prism.fm",
+      "pricingUrl": "https://www.prism.fm",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "allseated",
+      "name": "Prismm",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "Prismm: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.prismm.com",
+      "pricingUrl": "https://www.prismm.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "raken",
+      "name": "Raken",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Raken: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.rakenapp.com",
+      "pricingUrl": "https://www.rakenapp.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "record360",
+      "name": "Record360",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Record360: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.record360.com",
+      "pricingUrl": "https://www.record360.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "rentall",
+      "name": "Rentall",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Rentall: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.rentallsoftware.com",
+      "pricingUrl": "https://www.rentallsoftware.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "rentopian",
+      "name": "Rentopian",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "Rentopian: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.rentopian.com",
+      "pricingUrl": "https://www.rentopian.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "firmalyze",
+      "name": "Rouse Services",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Rouse Services: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.rouseservices.com",
+      "pricingUrl": "https://www.rouseservices.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "rw-elephant",
+      "name": "RW Elephant",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "RW Elephant: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.rwelephant.com",
+      "pricingUrl": "https://www.rwelephant.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "samsara-gg",
+      "name": "Samsara",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Samsara: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.samsara.com",
+      "pricingUrl": "https://www.samsara.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "sharegrid",
+      "name": "ShareGrid",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "ShareGrid: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.sharegrid.com",
+      "pricingUrl": "https://www.sharegrid.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "b2b-rental",
+      "name": "Sharetribe",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Sharetribe: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.sharetribe.com",
+      "pricingUrl": "https://www.sharetribe.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "syrinx",
+      "name": "Syrinx by Point of Rental",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Syrinx by Point of Rental: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.pointofrental.com/syrinx",
+      "pricingUrl": "https://www.pointofrental.com/syrinx",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "tapgoods",
+      "name": "TapGoods PRO",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "TapGoods PRO: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.tapgoods.com",
+      "pricingUrl": "https://www.tapgoods.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "teletrac",
+      "name": "Teletrac Navman",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Teletrac Navman: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.teletracnavman.com",
+      "pricingUrl": "https://www.teletracnavman.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "tenna",
+      "name": "Tenna",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Tenna: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.tenna.com",
+      "pricingUrl": "https://www.tenna.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "texada",
+      "name": "Texada Software",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Texada Software: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.texadasoftware.com",
+      "pricingUrl": "https://www.texadasoftware.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "trackunit",
+      "name": "Trackunit",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Trackunit: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.trackunit.com",
+      "pricingUrl": "https://www.trackunit.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "tripleseat",
+      "name": "Tripleseat",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "Tripleseat: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://tripleseat.com",
+      "pricingUrl": "https://tripleseat.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "twice-commerce",
+      "name": "TWICE Commerce",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "TWICE Commerce: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.twicecommerce.com",
+      "pricingUrl": "https://www.twicecommerce.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "verizon-connect",
+      "name": "Verizon Connect",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Verizon Connect: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.verizonconnect.com",
+      "pricingUrl": "https://www.verizonconnect.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "wedio",
+      "name": "Wedio",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "Wedio: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.wedio.com",
+      "pricingUrl": "https://www.wedio.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "wynne",
+      "name": "Wynne Systems",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Wynne Systems: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.wynnesystems.com",
+      "pricingUrl": "https://www.wynnesystems.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "yo-rent",
+      "name": "Yo!Rent",
+      "cat": "rental-erp",
+      "model": "quote",
+      "desc": "Yo!Rent: Cloud rental ERP for inventory availability, quotes, contracts, and billing across tool yards and equipment fleets.",
+      "url": "https://www.yo-rent.com",
+      "pricingUrl": "https://www.yo-rent.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "zaui-gg",
+      "name": "Zaui",
+      "cat": "event-av",
+      "model": "quote",
+      "desc": "Zaui: Event, party, tent, film, and AV production rental scheduling, crew dispatch, and kit prep platform.",
+      "url": "https://www.zaui.com",
+      "pricingUrl": "https://www.zaui.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "toolwatch",
+      "name": "AlignOps ToolWatch",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "AlignOps ToolWatch: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://alignops.com",
+      "pricingUrl": "https://alignops.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "asset-panda",
+      "name": "Asset Panda",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "Asset Panda: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.assetpanda.com",
+      "pricingUrl": "https://www.assetpanda.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "avalara-gg",
+      "name": "Avalara",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "Avalara: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.avalara.com",
+      "pricingUrl": "https://www.avalara.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "birdeye-gg",
+      "name": "Birdeye",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "Birdeye: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://birdeye.com",
+      "pricingUrl": "https://birdeye.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "bringg-gg",
+      "name": "Bringg",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "Bringg: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.bringg.com",
+      "pricingUrl": "https://www.bringg.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "cin7-gg",
+      "name": "Cin7",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "Cin7: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.cin7.com",
+      "pricingUrl": "https://www.cin7.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "circuit-gg",
+      "name": "Circuit for Teams",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "Circuit for Teams: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://getcircuit.com",
+      "pricingUrl": "https://getcircuit.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "clover-gg",
+      "name": "Clover POS",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "Clover POS: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.clover.com",
+      "pricingUrl": "https://www.clover.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "dispatchtrack",
+      "name": "DispatchTrack",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "DispatchTrack: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.dispatchtrack.com",
+      "pricingUrl": "https://www.dispatchtrack.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "dropbox-sign-gg",
+      "name": "Dropbox Sign",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "Dropbox Sign: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://sign.dropbox.com",
+      "pricingUrl": "https://sign.dropbox.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "emaint",
+      "name": "eMaint CMMS",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "eMaint CMMS: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.emaint.com",
+      "pricingUrl": "https://www.emaint.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "ezoffice",
+      "name": "EZO AssetSonar",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "EZO AssetSonar: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://ezo.io",
+      "pricingUrl": "https://ezo.io",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "fishbowl",
+      "name": "Fishbowl",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "Fishbowl: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.fishbowlinventory.com",
+      "pricingUrl": "https://www.fishbowlinventory.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "fracttal",
+      "name": "Fracttal",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "Fracttal: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.fracttal.com",
+      "pricingUrl": "https://www.fracttal.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "geotab-gg",
+      "name": "Geotab",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "Geotab: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.geotab.com",
+      "pricingUrl": "https://www.geotab.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "hippo-cmms",
+      "name": "Hippo CMMS",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "Hippo CMMS: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.hippocmms.com",
+      "pricingUrl": "https://www.hippocmms.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "hubspot-gg",
+      "name": "HubSpot CRM",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "HubSpot CRM: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.hubspot.com",
+      "pricingUrl": "https://www.hubspot.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "itemit",
+      "name": "itemit",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "itemit: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://itemit.com",
+      "pricingUrl": "https://itemit.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "katana-gg",
+      "name": "Katana",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "Katana: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://katanamrp.com",
+      "pricingUrl": "https://katanamrp.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "lightspeed-gg",
+      "name": "Lightspeed Retail",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "Lightspeed Retail: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.lightspeedhq.com",
+      "pricingUrl": "https://www.lightspeedhq.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "limble-gg",
+      "name": "Limble CMMS",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "Limble CMMS: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://limblecmms.com",
+      "pricingUrl": "https://limblecmms.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "loom-gg",
+      "name": "Loom",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "Loom: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.loom.com",
+      "pricingUrl": "https://www.loom.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "make-gg",
+      "name": "Make",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "Make: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.make.com",
+      "pricingUrl": "https://www.make.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "milwaukee-onekey",
+      "name": "Milwaukee ONE-KEY",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "Milwaukee ONE-KEY: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://onekey.milwaukeetool.com",
+      "pricingUrl": "https://onekey.milwaukeetool.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "samsara-maint",
+      "name": "Motive Fleet",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "Motive Fleet: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://gomotive.com",
+      "pricingUrl": "https://gomotive.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "nicejob-gg",
+      "name": "NiceJob",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "NiceJob: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://get.nicejob.com",
+      "pricingUrl": "https://get.nicejob.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "onfleet-gg",
+      "name": "Onfleet",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "Onfleet: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://onfleet.com",
+      "pricingUrl": "https://onfleet.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "otterwaiver",
+      "name": "OtterWaiver",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "OtterWaiver: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://otterwaiver.com",
+      "pricingUrl": "https://otterwaiver.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "pipedrive-gg",
+      "name": "Pipedrive",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "Pipedrive: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.pipedrive.com",
+      "pricingUrl": "https://www.pipedrive.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "podium-gg",
+      "name": "Podium",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "Podium: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.podium.com",
+      "pricingUrl": "https://www.podium.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "quickbooks-gg",
+      "name": "QuickBooks Online",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "QuickBooks Online: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://quickbooks.intuit.com",
+      "pricingUrl": "https://quickbooks.intuit.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "sharemytoolbox",
+      "name": "ShareMyToolbox",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "ShareMyToolbox: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.sharemytoolbox.com",
+      "pricingUrl": "https://www.sharemytoolbox.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "shopify-pos-gg",
+      "name": "Shopify POS",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "Shopify POS: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.shopify.com/pos",
+      "pricingUrl": "https://www.shopify.com/pos",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "stripe-gg",
+      "name": "Stripe",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "Stripe: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://stripe.com",
+      "pricingUrl": "https://stripe.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "taxjar-gg",
+      "name": "TaxJar",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "TaxJar: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.taxjar.com",
+      "pricingUrl": "https://www.taxjar.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "waiversign",
+      "name": "WaiverSign",
+      "cat": "waivers-pos",
+      "model": "quote",
+      "desc": "WaiverSign: Digital liability waivers, counter POS, payment gateways, SMS alerts, accounting, and crew ops for rental shops.",
+      "url": "https://www.waiversign.com",
+      "pricingUrl": "https://www.waiversign.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "wasp-barcode",
+      "name": "Wasp Barcode",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "Wasp Barcode: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.waspbarcode.com",
+      "pricingUrl": "https://www.waspbarcode.com",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "zoho-inventory",
+      "name": "Zoho Inventory",
+      "cat": "asset-barcode",
+      "model": "quote",
+      "desc": "Zoho Inventory: QR/barcode asset tagging, preventive CMMS maintenance, yard inspections, and delivery routing software.",
+      "url": "https://www.zoho.com/inventory",
+      "pricingUrl": "https://www.zoho.com/inventory",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "listmonk-oss",
+      "name": "listmonk",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app.",
+      "url": "https://listmonk.app",
+      "pricingUrl": "https://github.com/knadh/listmonk",
+      "rate": null,
+      "oss": {
+        "repo": "knadh/listmonk",
+        "license": "AGPL-3.0",
+        "stars": 24845,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "krayin-crm-oss",
+      "name": "laravel-crm",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
+      "url": "https://krayincrm.com",
+      "pricingUrl": "https://github.com/krayin/laravel-crm",
+      "rate": null,
+      "oss": {
+        "repo": "krayin/laravel-crm",
+        "license": "MIT",
+        "stars": 24424,
+        "pushedAt": "2026-12-21",
+        "archived": false
+      }
+    },
+    {
+      "slug": "docmost-oss",
+      "name": "docmost",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion.",
+      "url": "https://docmost.com",
+      "pricingUrl": "https://github.com/docmost/docmost",
+      "rate": null,
+      "oss": {
+        "repo": "docmost/docmost",
+        "license": "AGPL-3.0",
+        "stars": 22740,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "docuseal-oss",
+      "name": "docuseal",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "Open source DocuSign alternative. Create, fill, and sign digital documents \u270d\ufe0f",
+      "url": "https://www.docuseal.com",
+      "pricingUrl": "https://github.com/docusealco/docuseal",
+      "rate": null,
+      "oss": {
+        "repo": "docusealco/docuseal",
+        "license": "AGPL-3.0",
+        "stars": 19409,
+        "pushedAt": "2026-12-21",
+        "archived": false
+      }
+    },
+    {
+      "slug": "snipe-it-oss",
+      "name": "snipe-it",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "A free open source IT asset/license management system",
+      "url": "https://snipeitapp.com",
+      "pricingUrl": "https://github.com/grokability/snipe-it",
+      "rate": null,
+      "oss": {
+        "repo": "grokability/snipe-it",
+        "license": "AGPL-3.0",
+        "stars": 15426,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "inventree-oss",
+      "name": "InvenTree",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "Open Source Inventory Management System",
+      "url": "https://docs.inventree.org",
+      "pricingUrl": "https://github.com/inventree/InvenTree",
+      "rate": null,
+      "oss": {
+        "repo": "inventree/InvenTree",
+        "license": "MIT",
+        "stars": 8257,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "homebox-oss",
+      "name": "homebox",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "A continuation of HomeBox the inventory and organization system built for the Home User",
+      "url": "https://homebox.software",
+      "pricingUrl": "https://github.com/sysadminsmedia/homebox",
+      "rate": null,
+      "oss": {
+        "repo": "sysadminsmedia/homebox",
+        "license": "AGPL-3.0",
+        "stars": 8221,
+        "pushedAt": "2026-12-17",
+        "archived": false
+      }
+    },
+    {
+      "slug": "zammad-oss",
+      "name": "zammad",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "Zammad is a web based open source helpdesk/customer support system.",
+      "url": "https://zammad.org",
+      "pricingUrl": "https://github.com/zammad/zammad",
+      "rate": null,
+      "oss": {
+        "repo": "zammad/zammad",
+        "license": "AGPL-3.0",
+        "stars": 6230,
+        "pushedAt": "2026-12-23",
+        "archived": false
+      }
+    },
+    {
+      "slug": "killbill-oss",
+      "name": "killbill",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "Open-Source Subscription Billing & Payments Platform",
+      "url": "https://killbill.io",
+      "pricingUrl": "https://github.com/killbill/killbill",
+      "rate": null,
+      "oss": {
+        "repo": "killbill/killbill",
+        "license": "Apache-2.0",
+        "stars": 5917,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "plunk-oss",
+      "name": "plunk",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "The Open-Source Email Platform",
+      "url": "https://www.useplunk.com",
+      "pricingUrl": "https://github.com/useplunk/plunk",
+      "rate": null,
+      "oss": {
+        "repo": "useplunk/plunk",
+        "license": "AGPL-3.0",
+        "stars": 5690,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "freescout-oss",
+      "name": "freescout",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "FreeScout \u2014 Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative)",
+      "url": "https://freescout.net",
+      "pricingUrl": "https://github.com/freescout-help-desk/freescout",
+      "rate": null,
+      "oss": {
+        "repo": "freescout-help-desk/freescout",
+        "license": "AGPL-3.0",
+        "stars": 4744,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "easyappointments-oss",
+      "name": "easyappointments",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": ":date: Easy!Appointments - Self Hosted Appointment Scheduler",
+      "url": "https://easyappointments.org",
+      "pricingUrl": "https://github.com/alextselegidis/easyappointments",
+      "rate": null,
+      "oss": {
+        "repo": "alextselegidis/easyappointments",
+        "license": "GPL-3.0",
+        "stars": 4567,
+        "pushedAt": "2026-12-21",
+        "archived": false
+      }
+    },
+    {
+      "slug": "part-db-oss",
+      "name": "Part-DB-server",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "Part-DB is an Open source inventory management system for your electronic components",
+      "url": "https://docs.part-db.de/",
+      "pricingUrl": "https://github.com/Part-DB/Part-DB-server",
+      "rate": null,
+      "oss": {
+        "repo": "Part-DB/Part-DB-server",
+        "license": "AGPL-3.0",
+        "stars": 1894,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "solidinvoice-oss",
+      "name": "SolidInvoice",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "Simple and elegant invoicing solution.",
+      "url": "https://github.com/SolidInvoice/SolidInvoice",
+      "pricingUrl": "https://github.com/SolidInvoice/SolidInvoice",
+      "rate": null,
+      "oss": {
+        "repo": "SolidInvoice/SolidInvoice",
+        "license": "MIT",
+        "stars": 1006,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "atlas-cmms-oss",
+      "name": "cmms",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "#1 Self hosted CMMS web & mobile application that allows you to manage enterprise maintenance for free - Computerized Maintenance Management System",
+      "url": "https://atlas-cmms.com",
+      "pricingUrl": "https://github.com/Grashjs/cmms",
+      "rate": null,
+      "oss": {
+        "repo": "Grashjs/cmms",
+        "license": "AGPL-3.0",
+        "stars": 906,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "librebooking-oss",
+      "name": "librebooking",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "LibreBooking is an open-source resource scheduling solution. It provides a flexible, mobile-friendly, and extensible interface for organizations to manage re...",
+      "url": "https://librebooking.readthedocs.io/",
+      "pricingUrl": "https://github.com/LibreBooking/librebooking",
+      "rate": null,
+      "oss": {
+        "repo": "LibreBooking/librebooking",
+        "license": "GPL-3.0",
+        "stars": 873,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "seatsurfing-oss",
+      "name": "seatsurfing",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "Desk sharing, room reservation, free seating, and co-working for enterprises",
+      "url": "https://seatsurfing.io",
+      "pricingUrl": "https://github.com/seatsurfing/seatsurfing",
+      "rate": null,
+      "oss": {
+        "repo": "seatsurfing/seatsurfing",
+        "license": "GPL-3.0",
+        "stars": 324,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "classroombookings-oss",
+      "name": "classroombookings",
+      "cat": "oss-rental",
+      "model": "oss",
+      "desc": "The open source hassle-free room booking system for schools",
+      "url": "https://www.classroombookings.com/",
+      "pricingUrl": "https://github.com/classroombookings/classroombookings",
+      "rate": null,
+      "oss": {
+        "repo": "classroombookings/classroombookings",
+        "license": "AGPL-3.0",
+        "stars": 227,
+        "pushedAt": "2026-11-27",
+        "archived": false
+      }
+    }
+  ]
+}

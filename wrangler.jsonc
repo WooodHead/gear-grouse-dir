@@ -1,0 +1,77 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "gear-grouse-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS"
+  },
+  "env": {
+    "dev": {
+      "name": "gear-grouse-dir-dev",
+      "routes": [
+        {
+          "pattern": "geargrouse-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "2c0d88cd0a794741f9c16900e718e815"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "gear-grouse-dir-db-dev",
+          "database_id": "e41ab034-e16e-4842-b59f-51b7edbacd49"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "gear-grouse-dir",
+      "routes": [
+        {
+          "pattern": "geargrouse.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": [
+          "43 23 * * *"
+        ]
+      },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "2c0d88cd0a794741f9c16900e718e815"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "gear-grouse-dir-db",
+          "database_id": "ae9477c4-4b91-4a1b-b778-388c6b0203fa"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}
