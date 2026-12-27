@@ -47,6 +47,10 @@
         {
           "pattern": "geargrouse.windseed.app/*",
           "zone_name": "windseed.app"
+        },
+        {
+          "pattern": "geargrouse-dev.windseed.app/*",
+          "zone_name": "windseed.app"
         }
       ],
       "triggers": {
